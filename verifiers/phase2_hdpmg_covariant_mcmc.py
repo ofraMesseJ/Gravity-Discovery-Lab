@@ -78,14 +78,14 @@ def _run_covariant_action_proofs() -> Dict[str, Any]:
     g00 = -(1 + 2 * eps * PhiN)
     g11 = 1 - 2 * eps * PhiN
     u0 = -sp.sqrt(-g00)
-    # Disformal physical metric: gtilde_uv = exp(2*eps*PsiM)*(g_uv + u_u u_v) - exp(-2*eps*PsiM)*u_u u_v
+    # Disformal physical metric: gtilde_uv = exp(-2*eps*PsiM)*(g_uv + u_u u_v) - exp(2*eps*PsiM)*u_u u_v
     gt00 = sp.series(
-        sp.exp(2 * eps * PsiM) * (g00 + u0**2) - sp.exp(-2 * eps * PsiM) * u0**2,
+        sp.exp(-2 * eps * PsiM) * (g00 + u0**2) - sp.exp(2 * eps * PsiM) * u0**2,
         eps,
         0,
         2,
     ).removeO()
-    gt11 = sp.series(sp.exp(2 * eps * PsiM) * g11, eps, 0, 2).removeO()
+    gt11 = sp.series(sp.exp(-2 * eps * PsiM) * g11, eps, 0, 2).removeO()
     gt00_simp = sp.simplify(gt00)
     gt11_simp = sp.simplify(gt11)
 

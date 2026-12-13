@@ -6,8 +6,8 @@
       "gam_s - I*w0_s",
       "gam_s + I*w0_s"
     ],
-    "disformal_jordan_g00_O_c2": "-2*eps*(PhiN - PsiM) - 1",
-    "disformal_jordan_g11_O_c2": "-2*eps*(PhiN - PsiM) + 1",
+    "disformal_jordan_g00_O_c2": "-2*eps*(PhiN + PsiM) - 1",
+    "disformal_jordan_g11_O_c2": "-2*eps*(PhiN + PsiM) + 1",
     "effective_ppn_gamma": 1.0,
     "tensor_gw_speed_over_c": 1.0,
     "ctp_physical_limit_susceptibility": "kap_s*w0_s**2/(w0_s**2 + (gam_s + s)**2)",
