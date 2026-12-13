@@ -11,7 +11,8 @@
 [![CI Verification](https://github.com/ofraMesseJ/Gravity-Discovery-Lab/actions/workflows/verify.yml/badge.svg)](https://github.com/ofraMesseJ/Gravity-Discovery-Lab/actions/workflows/verify.yml)
 [![Read PDF](https://img.shields.io/badge/Read_Full_Paper-PDF-E8A838?style=flat-square&labelColor=08080A)](./paper/ofraMesseJ_Gravity_Discovery_Monograph_2026.pdf)
 [![Web Monograph](https://img.shields.io/badge/Web_Monograph-oframessej.com-F4F1EA?style=flat-square&labelColor=08080A)](https://oframessej.com/monographs/gravity-discovery-lab.html)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25154008-4EA876?style=flat-square&labelColor=08080A)](https://doi.org/10.5281/zenodo.25154008)
+[![DOI](https://img.shields.io/badge/MON--05_DOI-10.5281%2Fzenodo.25154008-4EA876?style=flat-square&labelColor=08080A)](https://doi.org/10.5281/zenodo.25154008)
+[![MON-06 DOI](https://img.shields.io/badge/MON--06_DOI-10.5281%2Fzenodo.25159000-4EA876?style=flat-square&labelColor=08080A)](https://doi.org/10.5281/zenodo.25159000)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B87814?style=flat-square&labelColor=08080A)](./LICENSE)
 
 ## Abstract
@@ -27,6 +28,8 @@ Across **450 automatically generated gravitational theory candidates** (60 boots
 ## Phase II (`MON-06`) — Peer-Review Hardening & Blind Out-of-Sample Validation
 
 - **Compiled Monograph PDF:** [`phase2/paper/ofraMesseJ_MON_06_Gravity_Phase_II_2026.pdf`](./phase2/paper/ofraMesseJ_MON_06_Gravity_Phase_II_2026.pdf)
+- **Web Monograph & Reader:** [`https://oframessej.com/monographs/gravity-discovery-lab-phase-ii.html`](https://oframessej.com/monographs/gravity-discovery-lab-phase-ii.html)
+- **Official Zenodo DOI:** [`10.5281/zenodo.25159000`](https://doi.org/10.5281/zenodo.25159000)
 - **Covariant `cHDPMG` + Blind 50/50 SPARC MCMC & External Gaia DR2 Milky Way:** [`phase2/results/studyA_hdpmg_covariant_mcmc.json`](./phase2/results/studyA_hdpmg_covariant_mcmc.json) (`R_hat = 1.0028`, blind SPARC RAR `0.11744 dex` vs. MOND `0.11685 dex` & NFW `0.12290 dex`, Cassini Saturn `|dg/g|_95% = 1.16e-11 < 1e-10`; Gaia DR2 Milky Way `32.95 km/s` vs. Newtonian `84.41 km/s`).
 - **18×18 Inhomogeneous 3+1 ADM `PV-DP-MAG` Proof & Spin Predictions:** [`phase2/results/studyB_pv_dp_mag_adm3p1.json`](./phase2/results/studyB_pv_dp_mag_adm3p1.json) (`rank = 12` / `8` DOFs across 5 curved configs at `alpha_RTQ = 0` vs. `rank = 13` BD ghost; luminal hyperbolicity; ARIADNE `Lambda_UV` reach `5.22e8 GeV` at `M_* = 1 meV`).
 
