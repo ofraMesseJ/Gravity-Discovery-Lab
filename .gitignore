@@ -10,4 +10,11 @@ paper/*.blg
 paper/*.toc
 paper/*.synctex.gz
 paper/main.pdf
+phase2/paper/*.aux
+phase2/paper/*.log
+phase2/paper/*.out
+phase2/paper/*.blg
+phase2/paper/*.bbl
+phase2/paper/*Notes.bib
+phase2/paper/main.pdf
 experiments/candidates.json

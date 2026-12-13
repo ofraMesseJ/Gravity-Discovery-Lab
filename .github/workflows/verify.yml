@@ -1,0 +1,62 @@
+name: Gravity Discovery Lab Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-lock.txt
+
+      - name: Run MON-05 generator and equivalence_killer.py from scratch
+        run: |
+          python generators/frontier_generator.py --frontier all --count 80 --seed 4001 --evolve --out /tmp/ci_candidates.json
+          python verifiers/equivalence_killer.py --in /tmp/ci_candidates.json --out /tmp/ci_survivors.json --dead-ends /tmp/ci_dead_ends.md --skip-inspire
+          python -c "import json; s=json.load(open('/tmp/ci_survivors.json')); assert len(s)==59, f'Expected 59 survivors, got {len(s)}'; print('Verified 59 Round-3 survivors from scratch')"
+
+      - name: Run MON-05 research_grade_validator.py
+        run: |
+          python verifiers/research_grade_validator.py
+
+      - name: Run Phase II (MON-06) Study A & Study B verifiers
+        run: |
+          python verifiers/phase2_hdpmg_covariant_mcmc.py --fast-ci
+          python verifiers/phase2_pv_dp_mag_adm3p1.py
+
+      - name: Assert all MON-05 and MON-06 scientific invariants
+        run: |
+          python -c "
+          import json
+          from pathlib import Path
+          s1 = json.loads(Path('paper/results/study1_hdpmg_sparc_gwosc.json').read_text())
+          s2 = json.loads(Path('paper/results/study2_pv_dp_mag_theorem.json').read_text())
+          s3 = json.loads(Path('paper/results/study3_discrete_4d_scaling.json').read_text())
+          sa = json.loads(Path('phase2/results/studyA_hdpmg_covariant_mcmc.json').read_text())
+          sb = json.loads(Path('phase2/results/studyB_pv_dp_mag_adm3p1.json').read_text())
+          assert s1['solar_system']['Saturn']['hdpmg_delta_g_over_g'] < 1e-10
+          assert s2['bianchi_i_adm_theorem']['rank_without_RTQ'] == 9
+          assert s3['l16_propagator']['evolved_eta_mean'] > 1.5
+          assert sa['train_mcmc_posteriors']['chdpmg']['r_hat_max'] < 1.05
+          assert sa['train_mcmc_posteriors']['chdpmg']['saturn_delta_g_over_g_95upper'] < 1e-10
+          assert sb['inhomogeneous_3p1_adm_theorem']['ranks_without_RTQ_5_configs'] == [12, 12, 12, 12, 12]
+          assert sb['inhomogeneous_3p1_adm_theorem']['ranks_with_RTQ_5_configs'] == [13, 13, 13, 13, 13]
+          assert sb['inhomogeneous_3p1_adm_theorem']['all_6_primary_constraints_identically_zero'] is True
+          print('All MON-05 and MON-06 scientific invariants passed!')
+          "

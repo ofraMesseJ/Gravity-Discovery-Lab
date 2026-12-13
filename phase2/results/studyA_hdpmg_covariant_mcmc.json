@@ -1,0 +1,106 @@
+{
+  "covariant_action_proofs": {
+    "nogo_1_algebraic_curl_nonzero_at_test_point": 0.000274,
+    "nogo_1_curl_vanishes": false,
+    "nogo_2_single_copy_rhp_poles": [
+      "gam_s - I*w0_s",
+      "gam_s + I*w0_s"
+    ],
+    "disformal_jordan_g00_O_c2": "-2*eps*(PhiN - PsiM) - 1",
+    "disformal_jordan_g11_O_c2": "-2*eps*(PhiN - PsiM) + 1",
+    "effective_ppn_gamma": 1.0,
+    "tensor_gw_speed_over_c": 1.0,
+    "ctp_physical_limit_susceptibility": "kap_s*w0_s**2/(w0_s**2 + (gam_s + s)**2)",
+    "thin_disk_qumond_2d_comparison": {
+      "disk_aspect_b_over_a": 0.05,
+      "radial_range_R_over_a": [
+        1.0,
+        10.0
+      ],
+      "mean_abs_delta_V_over_V": 0.0012,
+      "max_abs_delta_V_over_V": 0.0019
+    }
+  },
+  "sparc_split": {
+    "total_quality_cut_galaxies": 153,
+    "train_galaxies": 77,
+    "blind_test_galaxies": 76,
+    "fast_ci_mode": false
+  },
+  "train_mcmc_posteriors": {
+    "chdpmg": {
+      "a0_m_s2_median": 2.1233016203189614e-10,
+      "a0_m_s2_68ci": [
+        2.0901878637551844e-10,
+        2.166051882737369e-10
+      ],
+      "kappa_m_median": 0.81682,
+      "kappa_m_68ci": [
+        0.80694,
+        0.8307
+      ],
+      "r_hat_max": 1.0028,
+      "saturn_delta_g_over_g_median": 8.682722385826453e-12,
+      "saturn_delta_g_over_g_95upper": 1.1597451619498548e-11
+    },
+    "static_mond": {
+      "a0_m_s2_median": 1.1045159165097482e-10,
+      "a0_m_s2_68ci": [
+        1.0978382338882799e-10,
+        1.110703627020767e-10
+      ],
+      "r_hat_max": 1.002
+    }
+  },
+  "blind_test_sparc": {
+    "chdpmg": {
+      "n_test_galaxies": 76,
+      "n_test_points": 1584,
+      "extra_halo_params_per_galaxy": 0,
+      "rar_rms_dex": 0.11744,
+      "median_galaxy_reduced_chi2": 1.377,
+      "mean_galaxy_reduced_chi2": 2.886,
+      "total_bic": 6228.54,
+      "total_aic": 6228.54,
+      "total_laplace_logZ": -4008.74
+    },
+    "mond": {
+      "n_test_galaxies": 76,
+      "n_test_points": 1584,
+      "extra_halo_params_per_galaxy": 0,
+      "rar_rms_dex": 0.11685,
+      "median_galaxy_reduced_chi2": 1.387,
+      "mean_galaxy_reduced_chi2": 2.816,
+      "total_bic": 6149.6,
+      "total_aic": 6149.6,
+      "total_laplace_logZ": -3966.04
+    },
+    "nfw": {
+      "n_test_galaxies": 76,
+      "n_test_points": 1584,
+      "extra_halo_params_per_galaxy": 2,
+      "rar_rms_dex": 0.1229,
+      "median_galaxy_reduced_chi2": 1.045,
+      "mean_galaxy_reduced_chi2": 2.383,
+      "total_bic": 4892.7,
+      "total_aic": 4772.38,
+      "total_laplace_logZ": -3278.68
+    }
+  },
+  "external_milky_way_gaia_dr2": {
+    "n_radial_bins": 38,
+    "r_kpc_range": [
+      5.27,
+      24.82
+    ],
+    "newtonian_rms_km_s": 84.41,
+    "newtonian_chi2_nu": 83.339,
+    "frozen_mond_rms_km_s": 24.27,
+    "frozen_mond_chi2_nu": 6.799,
+    "frozen_chdpmg_rms_km_s": 32.95,
+    "frozen_chdpmg_chi2_nu": 13.397,
+    "cautun_fitted_nfw_rms_km_s": 9.48
+  },
+  "inspire_hep_qumond_ctp_hits": 0,
+  "elapsed_seconds": 407.25
+}

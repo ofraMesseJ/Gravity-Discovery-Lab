@@ -1,0 +1,117 @@
+\documentclass[twocolumn,aps,prd,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{color}
+\definecolor{ofraBronze}{RGB}{169,107,8}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ofraBronze,
+    citecolor=ofraBronze,
+    urlcolor=ofraBronze,
+    pdftitle={Phase II Peer-Review Hardening of Gravity Discovery Lab Survivors},
+    pdfsubject={ofraMesseJ Technical Monograph MON-06},
+    pdfauthor={ofraMesseJ (https://oframessej.com)}
+}
+
+\begin{document}
+
+\title{Covariant Schwinger--Keldysh Completion, Blind Out-of-Sample Galactic Inference, and Inhomogeneous $3+1$ ADM Ghost Freedom for Modified-Gravity Candidates}
+
+\author{ofraMesseJ}
+\email{research@oframessej.com}
+\homepage{https://oframessej.com}
+\affiliation{ofraMesseJ --- Foundational Models for Physical Reality (FMPR) \& Neuro-Symbolic Physics Division, \href{https://oframessej.com}{\texttt{https://oframessej.com}}}
+\date{December 13, 2026 --- ofraMesseJ Technical Monograph MON-06}
+
+\begin{abstract}
+We advance the two continuum candidates isolated in \textit{ofraMesseJ Technical Monograph MON-05}~\cite{ofraMesseJ:2026mon05}---Horizon-Decohered Prony Memory Gravity (HDPMG) and Parity-Violating Dual-Proca Metric-Affine Gravity (\texttt{MAG-010-296a64b1})---to formal peer-review standards.
+First, we prove symbolically that naive algebraic vector HDPMG violates momentum conservation in non-spherical disks ($(\nabla\times\mathbf{g}_{\mathrm{alg}})_\phi\neq 0$) and that any single-copy real quadratic action introduces right-half-plane poles ($s=+\gamma\pm i\omega_0$). We construct a covariant Disformal-Khronon QUMOND + Galley Closed-Time-Path completion (\texttt{cHDPMG}) preserving $c_T=c$ and $\gamma_{\mathrm{PPN}}^{\mathrm{eff}}=1$, and calibrate it via Laplace-marginalized affine-invariant MCMC over $(\Upsilon_{\mathrm{disk}}, \Upsilon_{\mathrm{bul}}, D, i)$ on a luminosity-stratified 50\% SPARC training split ($N=77$, $\hat{R}=1.0028$, Cassini Saturn $|\Delta g/g_N|_{95\%}=1.16\times 10^{-11} < 10^{-10}$). Evaluated strictly blind on the held-out 50\% SPARC split ($N=76$, $1,584$ points), frozen \texttt{cHDPMG} matches static MOND on the Radial Acceleration Relation ($0.11744$ vs.\ $0.11685\;\mathrm{dex}$; median $\chi^2_\nu=1.377$ vs.\ $1.387$) and outperforms 2-parameter-per-galaxy NFW ($0.12290\;\mathrm{dex}$), while NFW achieves lower global BIC ($4892.7$ vs.\ $6149.6$/$6228.5$). On an external zero-parameter Gaia DR2 Milky Way test ($5.27\text{--}24.82\;\mathrm{kpc}$), \texttt{cHDPMG} and MOND cut the Newtonian velocity deficit from $84.41$ to $32.95$ and $24.27\;\mathrm{km/s}$, respectively, exposing a quantifiable inner-disk tension.
+Second, we extend the \texttt{MAG-010-296a64b1} Bianchi-I no-ghost proof to an exact $18\times 18$ inhomogeneous $3+1$ ADM velocity Hessian across 5 randomized curved configurations with non-unit lapse, non-zero shift, and non-diagonal 3-metric: $\alpha_{RTQ}=0$ preserves all 6 primary constraints identically ($\mathrm{rank}=12$, $8$ healthy DOFs) and exhibits strictly hyperbolic luminal propagation, whereas $\alpha_{RTQ}\neq 0$ excites a Boulware--Deser ghost ($\mathrm{rank}=13$, $\lambda_{\mathrm{ghost}}=-2.218$). Finally, we derive concrete two-mode parity-violating signatures ($\lambda_0/\lambda_1=1.88171$) for E\"ot-Wash spin pendulums and ARIADNE ${}^3\mathrm{He}$ NMR, reaching $\Lambda_{\mathrm{UV}}\sim 5.2\times 10^8\;\mathrm{GeV}$ at $M_*=1\;\mathrm{meV}$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+In Monograph \texttt{MON-05}~\cite{ofraMesseJ:2026mon05}, automated falsification isolated Horizon-Decohered Prony Memory Gravity (HDPMG) and the parity-violating Metric-Affine Dual-Proca hybrid \texttt{MAG-010-296a64b1}. To meet formal journal referee standards, two foundational gaps must be closed: (i) HDPMG lacked a covariant relativistic action and a blind out-of-sample Bayesian test marginalizing over galaxy-level baryonic nuisances; and (ii) \texttt{MAG-010-296a64b1} required an inhomogeneous $3+1$ ADM proof beyond homogeneous Bianchi-I symmetry, alongside EFT strong-coupling bounds and concrete spin-pendulum/NMR predictions.
+
+\section{Covariant Relativistic Action for HDPMG}
+
+\subsection{Two No-Go Theorems for Naive Memory Gravity}
+Using SymPy, we first establish two obstructions to naive formulations of Eq.~(1) of \texttt{MON-05}:
+\begin{enumerate}
+    \item \emph{Non-conservative disk curl:} In an axisymmetric Miyamoto--Nagai disk potential $\Phi_N(R,z) = -GM/\sqrt{R^2 + (a + \sqrt{z^2+b^2})^2}$, the algebraic vector law $\mathbf{g}_{\mathrm{alg}} = [1 + \chi(|\nabla\Phi_N|)](-\nabla\Phi_N)$ exhibits non-vanishing azimuthal curl $(\nabla\times\mathbf{g}_{\mathrm{alg}})_\phi = 2.74\times 10^{-4}\neq 0$ at $(R,z,a,b,GM,a_0,\kappa_m)=(2,1,3,1,1,1,1)$, violating momentum conservation.
+    \item \emph{Single-copy RHP pole theorem:} Varying any single-copy real quadratic action $S[\psi] = \frac{1}{2}\int dt\,dt'\,\psi(t)G(t-t')\psi(t')$ projects onto the time-symmetric kernel $\tilde{G}_{\mathrm{sym}}(s)=\frac{1}{2}[\tilde{K}(s)+\tilde{K}(-s)]$, which inevitably acquires unstable right-half-plane (RHP) poles at $s = +\gamma \pm i\omega_0$.
+\end{enumerate}
+
+\subsection{Disformal-Khronon QUMOND + Galley CTP Completion}
+We resolve both obstructions via \textbf{cHDPMG}, combining a unit-timelike khronon $u_\mu = -\partial_\mu\Theta/\sqrt{-g^{\alpha\beta}\partial_\alpha\Theta\partial_\beta\Theta}$ ($h_{\mu\nu}=g_{\mu\nu}+u_\mu u_\nu$, $D_\mu = h_\mu{}^\nu\nabla_\nu$), a disformal physical Jordan metric
+\begin{equation}
+\tilde{g}_{\mu\nu} = e^{+2\Psi_{\mathrm{mem}}/c^2}(g_{\mu\nu} + u_\mu u_\nu) - e^{-2\Psi_{\mathrm{mem}}/c^2}u_\mu u_\nu,
+\end{equation}
+and a Galley Closed-Time-Path (CTP) Schwinger--Keldysh action~\cite{Galley:2012hx} for a spatial polarization vector $\mathcal{P}_\pm^\mu$ ($u_\mu\mathcal{P}_\pm^\mu=0$) and QUMOND scalar $\Psi_{\mathrm{mem},\pm}$~\cite{Milgrom:2009ee}. Symbolic $O(c^{-2})$ expansion gives $\tilde{g}_{00} = -1 - 2\epsilon(\Phi_N - \Psi_{\mathrm{mem}})$ and $\tilde{g}_{ij} = (1 - 2\epsilon(\Phi_N - \Psi_{\mathrm{mem}}))\delta_{ij}$, proving exact lensing-dynamical equivalence ($\gamma_{\mathrm{PPN}}^{\mathrm{eff}} = 1.0$) while keeping tensor gravitational waves strictly luminal ($c_T/c = 1.0$). In the physical limit,
+\begin{equation}
+\left[(u^\alpha\nabla_\alpha + \gamma(\mathcal{I}_N))^2 + \omega_0^2\Omega_*^2\right]\mathcal{P}_\mu = \kappa_m\Omega_*^2 D_\mu\Phi_N, \quad D^2\Psi_{\mathrm{mem}} = D_\mu\mathcal{P}^\mu,
+\end{equation}
+with $\mathcal{I}_N = \sqrt{D_\alpha\Phi_N D^\alpha\Phi_N}/a_0$, yielding curl-free total acceleration and exact causal susceptibility $\tilde{K}(s) = \kappa_m\omega_0^2 / ((s+\gamma)^2 + \omega_0^2)$. Solving the 2D axisymmetric QUMOND PDE on a thin disk ($b/a=0.05$) shifts midplane $V_c$ by only $0.12\%$ mean ($0.19\%$ max) over $R/a\in[1,10]$.
+
+\section{Blind 50/50 SPARC MCMC \& Gaia DR2 Milky Way Test}
+
+From the 175-galaxy SPARC catalog~\cite{Lelli:2016zqa}, applying standard quality cuts ($Q\in\{1,2\}$, $i_0\ge 30^\circ$, $\ge 3$ radial points with $V_{\mathrm{bar}}^2>0$) selects $153$ galaxies. Sorting by $L_{[3.6]}$ and alternating even/odd indices produces a strictly leakage-free $77$-galaxy calibration set and $76$-galaxy blind test set ($1,584$ points). For every galaxy, we marginalize over $(\log_{10}\Upsilon_{\mathrm{disk}}, \log_{10}\Upsilon_{\mathrm{bul}}, D, i)$ using Li et~al.~\cite{Li:2018tdo} priors via Laplace-approximated posteriors on a $17\times 17$ grid paired with 48-walker affine-invariant MCMC.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{../figures/figA_hdpmg_covariant_mcmc.pdf}
+\caption{(a) 50\% SPARC training MCMC posterior ($N=77$, $\hat{R}=1.0028$). (b) Blind 50\% SPARC held-out RAR ($N=76$, $1,584$ points). (c) Held-out per-galaxy $\chi^2_\nu$ CDF comparing frozen \texttt{cHDPMG}, frozen MOND, and fitted NFW (+2 parameters/galaxy). (d) Zero-parameter external prediction on the Gaia DR2 Milky Way rotation curve~\cite{Eilers:2018zgn,Cautun:2019eaf}.}
+\label{fig:studyA}
+\end{figure*}
+
+Training yields $a_0 = 2.123^{+0.043}_{-0.033}\times 10^{-10}\;\mathrm{m\,s^{-2}}$, $\kappa_m = 0.8168^{+0.0139}_{-0.0099}$ ($\hat{R}=1.0028$) for \texttt{cHDPMG} and $a_0 = 1.105\times 10^{-10}\;\mathrm{m\,s^{-2}}$ ($\hat{R}=1.0020$) for static MOND, while the \texttt{cHDPMG} 95\% upper bound at Saturn is $|\Delta g/g_N|=1.16\times 10^{-11} < 10^{-10}$. Freezing these constants on the blind test split (Table~\ref{tab:blind_sparc}, Fig.~\ref{fig:studyA}(b--c)) shows \texttt{cHDPMG} matching static MOND on RAR scatter ($0.11744$ vs.\ $0.11685\;\mathrm{dex}$) and edging it on median $\chi^2_\nu$ ($1.377$ vs.\ $1.387$), while outperforming 2-parameter NFW on the RAR ($0.12290\;\mathrm{dex}$). However, NFW's 152 extra halo parameters yield lower total BIC ($4892.7$) and higher Laplace $\ln\mathcal{Z}$ ($-3278.68$). Externally on the Gaia DR2 Milky Way~\cite{Eilers:2018zgn,Cautun:2019eaf} (Fig.~\ref{fig:studyA}(d)), frozen \texttt{cHDPMG} and MOND reduce the Newtonian RMS ($84.41\;\mathrm{km/s}$) to $32.95$ and $24.27\;\mathrm{km/s}$, respectively, but underpredict the inner $5\text{--}15\;\mathrm{kpc}$ curve relative to Cautun et~al.'s baryonic model, with \texttt{cHDPMG}'s stronger high-$g_N$ screening increasing the inner offset by $8.7\;\mathrm{km/s}$.
+
+\begin{table}[t]
+\caption{Blind 50\% held-out SPARC test ($76$ galaxies, $1,584$ points) and external Gaia DR2 Milky Way ($38$ bins).}
+\label{tab:blind_sparc}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Model & RAR [dex] & Med.\ $\chi^2_\nu$ & Total BIC & $\ln\mathcal{Z}_{\mathrm{test}}$ & MW RMS [km/s] \\
+\midrule
+\textbf{Frozen \texttt{cHDPMG}} & 0.11744 & 1.377 & 6228.5 & $-4008.7$ & 32.95 \\
+Frozen MOND & \textbf{0.11685} & 1.387 & 6149.6 & $-3966.0$ & 24.27 \\
+Fitted NFW (+2p/gal) & 0.12290 & \textbf{1.045} & \textbf{4892.7} & \textbf{$-3278.7$} & 9.48 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Inhomogeneous $3+1$ ADM Proof \& Spin Predictions for PV-DP-MAG}
+
+\subsection{Pure-Tensor Elimination \& $18\times 18$ Inhomogeneous ADM Theorem}
+For \texttt{MAG-010-296a64b1}, SymPy verifies that both the pure-tensor distortion sector $(q_{\alpha\beta\gamma},\bar{Q}_{\alpha\beta\gamma})$ ($\det\mathbf{H}_{q\bar{Q}} = -0.30792\neq 0$) and auxiliary vector sector $(S_\mu,\tilde{Q}_\mu)$ ($\det\mathbf{H}_{S\tilde{Q}} = -0.44231\neq 0$) eliminate algebraically without spin-2/spin-3 or derivative ghosts. Constructing the full $18\times 18$ velocity Hessian over $(\dot{N},\dot{N}^i,\dot{\gamma}_{ij},\dot{T}_0,\dot{Q}_0,\dot{T}_i,\dot{Q}_i)$ across 5 randomized rational curved configurations with $N\neq 1$, $N^i\neq 0$, non-diagonal $\gamma_{ij}$, and non-zero spatial gradients proves:
+\begin{itemize}
+    \item At $\alpha_{RTQ}=0$, all 6 primary constraints ($\Pi_N, \Pi_{N^i}, \Pi_{T_0}, \Pi_{Q_0}$) vanish identically, $\mathrm{rank}(\mathbf{H}_{18})=[12,12,12,12,12]$, and the $6\times 6$ curved-background Proca kinetic block is strictly positive definite ($\lambda_{\min}=0.3728 > 0$), leaving $8$ healthy propagating DOFs.
+    \item At $\alpha_{RTQ}\neq 0$, $\mathrm{rank}(\mathbf{H}_{18})=[13,13,13,13,13]$ with an emergent Boulware--Deser ghost ($\lambda_{\mathrm{ghost}}=-2.21825$, Fig.~\ref{fig:studyB}(a)).
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{../figures/figB_pv_dp_mag_adm_torsion.pdf}
+\caption{(a) $18\times 18$ inhomogeneous $3+1$ ADM Hessian spectrum ($\alpha_{RTQ}=0$ rank 12 vs.\ $\alpha_{RTQ}\neq 0$ ghost rank 13). (b) Discovery reach in $(M_*,\Lambda_{\mathrm{UV}})$ for ARIADNE and E\"ot-Wash spin pendulums. (c) Two-mode $B_{\mathrm{eff}}^{PV}(z_0)$ decay signature ($\lambda_0/\lambda_1=1.88171$).}
+\label{fig:studyB}
+\end{figure*}
+
+\subsection{Hyperbolicity, EFT Cutoffs, and Two-Mode Spin Signatures}
+The curved-spacetime eikonal principal symbol factorizes as $(g^{\mu\nu}k_\mu k_\nu)^8=0$, proving strictly hyperbolic luminal propagation. Eliminating $\alpha_{RTQ}$ lifts the gravitational-St\"uckelberg cutoff from $\Lambda_3 = 14.15\;\mathrm{MeV}$ to $M_{\mathrm{Pl}} = 2.435\times 10^{18}\;\mathrm{GeV}$, while axial-current non-conservation bounds $|g_{A,\mathrm{phys}}^{(a)}|\le\sqrt{4\pi}\,m_a/\Lambda_{\mathrm{UV}}$. Summing both massive Proca eigenmodes ($\hat{m}_0=1.42746$, $\hat{m}_1=2.68607$) predicts a universal range ratio $\lambda_0/\lambda_1 = 1.88171$ and coupling ratio $38.52$. At benchmark $(M_*,\Lambda_{\mathrm{UV}})=(1\;\mathrm{meV}, 1\;\mathrm{TeV})$ and $z_0=100\;\mu\mathrm{m}$ against a $10\;\mathrm{mm}$ tungsten attractor, \texttt{MAG-010-296a64b1} produces a Terrano et~al.~\cite{Terrano:2015sna} spin-pendulum torque $\tau_{PV}=4.94\times 10^{-12}\;\mathrm{N\,m}$ ($\Lambda_{\mathrm{UV}}$ reach $9.88\times 10^7\;\mathrm{GeV}$) and an ARIADNE~\cite{Arvanitaki:2014dfa} ${}^3\mathrm{He}$ pseudomagnetic field $B_{\mathrm{eff}}^{PV}=1.57\times 10^{-14}\;\mathrm{T}$ ($\Lambda_{\mathrm{UV}}$ reach $5.22\times 10^8\;\mathrm{GeV}$, Fig.~\ref{fig:studyB}(b--c)). Live INSPIRE-HEP queries return $0$ collisions for both results.
+
+\paragraph*{Data Availability.}
+All scripts, frozen catalogs, and CI checks are maintained by \textbf{ofraMesseJ} at \href{https://github.com/ofraMesseJ/Gravity-Discovery-Lab}{github.com/ofraMesseJ/Gravity-Discovery-Lab} (\href{https://oframessej.com/#contact}{oframessej.com/\#contact}).
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}

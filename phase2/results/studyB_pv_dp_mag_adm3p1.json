@@ -1,0 +1,100 @@
+{
+  "champion_id": "MAG-010-296a64b1",
+  "pure_tensor_and_aux_elimination": {
+    "pure_tensor_hessian_det": -0.3079226666666667,
+    "pure_tensor_invertible": true,
+    "aux_vector_hessian_det": -0.4423074074074074,
+    "aux_vector_invertible": true
+  },
+  "inhomogeneous_3p1_adm_theorem": {
+    "hessian_dim": 18,
+    "symbolic_primary_constraints_zero_alpha_RTQ": {
+      "dN": true,
+      "dN1": true,
+      "dN2": true,
+      "dN3": true,
+      "dT0": true,
+      "dQ0": true
+    },
+    "all_6_primary_constraints_identically_zero": true,
+    "ranks_without_RTQ_5_configs": [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "ranks_with_RTQ_5_configs": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "min_proca_6x6_kinetic_eigenvalue_across_configs": 0.372795,
+    "curved_spacetime_propagating_dofs_without_RTQ": 8,
+    "eigs_without_RTQ_trial0": [
+      -0.93749,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.40256,
+      0.41631,
+      0.49294,
+      0.52088,
+      0.52663,
+      0.84395,
+      0.88149,
+      1.10404,
+      1.4291,
+      1.84914,
+      1.86952
+    ],
+    "eigs_with_RTQ_trial0": [
+      -2.21825,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      0.39756,
+      0.41146,
+      0.48997,
+      0.52046,
+      0.52662,
+      0.83788,
+      0.85318,
+      1.07246,
+      1.33401,
+      1.43055,
+      1.8537,
+      2.11899
+    ],
+    "negative_ghost_eigenvalues_with_RTQ": [
+      -2.21825
+    ]
+  },
+  "hyperbolicity_and_eft_cutoffs": {
+    "principal_symbol_factorization": "(g00*k0**2 + 2*g01*k0*k1 + g11*k1**2)**8",
+    "strictly_hyperbolic_luminal": true,
+    "light_mode_mass_meV_at_Mstar_min": 1.0782,
+    "broken_RTQ_cutoff_Lambda3_MeV": 14.146,
+    "safe_PV_DP_MAG_gravitational_cutoff_GeV": 2.43536e+18
+  },
+  "spin_torsion_predictions": {
+    "universal_eigenmode_range_ratio_lam0_over_lam1": 1.88171,
+    "universal_coupling_ratio_mode1_over_mode0": 38.52,
+    "benchmark_M_star_meV": 1.0,
+    "benchmark_lam0_um": 138.24,
+    "benchmark_lam1_um": 73.46,
+    "ariadne_B_eff_100um_1TeV_T": 1.5664e-14,
+    "ariadne_Lambda_UV_reach_GeV_at_1meV": 522119420.1,
+    "eot_wash_torque_100um_1TeV_Nm": 4.9377e-12,
+    "eot_wash_Lambda_UV_reach_GeV_at_1meV": 98753589.7
+  },
+  "inspire_hep_adm_ariadne_hits": 0,
+  "elapsed_seconds": 70.18
+}
