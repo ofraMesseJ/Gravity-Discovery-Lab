@@ -1,0 +1,73 @@
+{
+  "id": "MEM-027-bf8a9a0e",
+  "frontier": "memory_gravity",
+  "kernel_type": "multi_prony",
+  "ligo_400mpc_astro_benchmark": {
+    "omega_star_rad_s": 1e-16,
+    "max_aligned_dephasing_rad": 0.0,
+    "delta_vg_over_c_100hz": 0.0,
+    "killed_by_gwtc_3sigma": false
+  },
+  "gwtc_3sigma_bound": {
+    "omega_star_max_rad_s": 5.4497543677005116e-06,
+    "max_aligned_dephasing_at_bound_rad": 0.0,
+    "delta_vg_over_c_100hz_at_bound": 0.0
+  },
+  "ringdown_tail": {
+    "tail_regime": "damped_prony_echo_poles",
+    "power_law_exponent": -3.0,
+    "echo_pole_frequencies_dimless": [
+      {
+        "alpha": 0.3,
+        "omega": 1.944
+      }
+    ],
+    "comparison_to_gr_price_tail": "Standard GR t^-3 tail modulated by damped Prony QNM echoes"
+  },
+  "sample_dephasing_hz": [
+    {
+      "f_hz": 10.0,
+      "delta_phi_at_bound_rad": -980.12647
+    },
+    {
+      "f_hz": 17.94,
+      "delta_phi_at_bound_rad": -653.41764
+    },
+    {
+      "f_hz": 32.17,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 58.48,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 104.9,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 188.15,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 342.0,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 613.43,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 1100.31,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 2000.0,
+      "delta_phi_at_bound_rad": 0.0
+    }
+  ],
+  "plot_file": "gw_dispersion.png",
+  "overall_rank": 3,
+  "in_top_n": false,
+  "survival_score": 89.69
+}

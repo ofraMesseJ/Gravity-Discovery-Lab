@@ -1,0 +1,88 @@
+{
+  "champion_id": "DSC-003-c8e35ceb",
+  "genome": {
+    "curvature_rewire_bias": -1.151,
+    "triangle_birth_threshold": 1.644,
+    "high_degree_prune_prob": 0.505,
+    "steps": 22,
+    "estimator_v": 2
+  },
+  "finite_size_scaling": [
+    {
+      "L": 4,
+      "N_nodes": 64,
+      "n_seeds": 5,
+      "frac_contraction_mean": 0.5,
+      "frac_contraction_std": 0.0,
+      "ds_uv_mean": 1.6732,
+      "ds_ir_peak_mean": 3.5629,
+      "ds_ir_peak_std": 0.0426,
+      "d_hausdorff_mean": 1.8072
+    },
+    {
+      "L": 8,
+      "N_nodes": 512,
+      "n_seeds": 5,
+      "frac_contraction_mean": 0.5333,
+      "frac_contraction_std": 0.0408,
+      "ds_uv_mean": 1.6756,
+      "ds_ir_peak_mean": 4.1691,
+      "ds_ir_peak_std": 0.0349,
+      "d_hausdorff_mean": 2.5838
+    },
+    {
+      "L": 12,
+      "N_nodes": 1728,
+      "n_seeds": 5,
+      "frac_contraction_mean": 0.6,
+      "frac_contraction_std": 0.0416,
+      "ds_uv_mean": 1.6757,
+      "ds_ir_peak_mean": 4.2089,
+      "ds_ir_peak_std": 0.013,
+      "d_hausdorff_mean": 2.8257
+    },
+    {
+      "L": 16,
+      "N_nodes": 4096,
+      "n_seeds": 3,
+      "frac_contraction_mean": 0.5972,
+      "frac_contraction_std": 0.0196,
+      "ds_uv_mean": 1.6748,
+      "ds_ir_peak_mean": 4.2077,
+      "ds_ir_peak_std": 0.0166,
+      "d_hausdorff_mean": 2.941
+    }
+  ],
+  "l16_propagator": {
+    "evolved_eta_mean": 1.7172,
+    "evolved_eta_std": 0.0921,
+    "control_3d_torus_eta": 1.0836
+  },
+  "l12_phase_diagram": [
+    {
+      "bias": -1.4,
+      "frac_contraction_mean": 0.5556,
+      "ds_ir_peak_mean": 4.2153
+    },
+    {
+      "bias": -0.7,
+      "frac_contraction_mean": 0.5556,
+      "ds_ir_peak_mean": 4.2175
+    },
+    {
+      "bias": 0.0,
+      "frac_contraction_mean": 0.4444,
+      "ds_ir_peak_mean": 3.3515
+    },
+    {
+      "bias": 0.7,
+      "frac_contraction_mean": 0.0556,
+      "ds_ir_peak_mean": 2.8415
+    },
+    {
+      "bias": 1.4,
+      "frac_contraction_mean": 0.0556,
+      "ds_ir_peak_mean": 2.8415
+    }
+  ]
+}

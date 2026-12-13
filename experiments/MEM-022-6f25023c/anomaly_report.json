@@ -1,0 +1,68 @@
+{
+  "id": "MEM-022-6f25023c",
+  "frontier": "memory_gravity",
+  "kernel_type": "fractional_prony",
+  "ligo_400mpc_astro_benchmark": {
+    "omega_star_rad_s": 1e-16,
+    "max_aligned_dephasing_rad": 29383.542837175468,
+    "delta_vg_over_c_100hz": 2.220446049250313e-16,
+    "killed_by_gwtc_3sigma": true
+  },
+  "gwtc_3sigma_bound": {
+    "omega_star_max_rad_s": 4.3991265297865274e-18,
+    "max_aligned_dephasing_at_bound_rad": 0.0,
+    "delta_vg_over_c_100hz_at_bound": 0.0
+  },
+  "ringdown_tail": {
+    "tail_regime": "anomalous_fractional_power_law",
+    "power_law_exponent": -1.785,
+    "exponential_cutoff_rate_dimless": 0.804,
+    "comparison_to_gr_price_tail": "t^(-1.785) * exp(-0.804*Omega_* * t) vs GR t^-3"
+  },
+  "sample_dephasing_hz": [
+    {
+      "f_hz": 10.0,
+      "delta_phi_at_bound_rad": -326.70882
+    },
+    {
+      "f_hz": 17.94,
+      "delta_phi_at_bound_rad": -653.41764
+    },
+    {
+      "f_hz": 32.17,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 58.48,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 104.9,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 188.15,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 342.0,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 613.43,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 1100.31,
+      "delta_phi_at_bound_rad": 0.0
+    },
+    {
+      "f_hz": 2000.0,
+      "delta_phi_at_bound_rad": 0.0
+    }
+  ],
+  "plot_file": "gw_dispersion.png",
+  "overall_rank": 2,
+  "in_top_n": true,
+  "survival_score": 90.26
+}

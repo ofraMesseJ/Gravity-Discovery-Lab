@@ -1,0 +1,140 @@
+\documentclass[twocolumn,aps,prd,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{color}
+\definecolor{ofraBronze}{RGB}{169,107,8}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ofraBronze,
+    citecolor=ofraBronze,
+    urlcolor=ofraBronze,
+    pdftitle={Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers},
+    pdfsubject={ofraMesseJ Technical Monograph MON-05},
+    pdfauthor={ofraMesseJ (https://oframessej.com)}
+}
+
+\begin{document}
+
+\title{Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers: Horizon-Decohered Causal Memory, Curved-Spacetime Ghost-Free Parity-Violating Metric-Affine Proca Hybrids, and Emergent 4D Discrete Forman-Ricci Geometry}
+
+\author{ofraMesseJ}
+\email{research@oframessej.com}
+\homepage{https://oframessej.com}
+\affiliation{ofraMesseJ --- Foundational Models for Physical Reality (FMPR) \& Neuro-Symbolic Physics Division, \href{https://oframessej.com}{\texttt{https://oframessej.com}}}
+\date{December 13, 2026 --- ofraMesseJ Technical Monograph MON-05}
+
+\begin{abstract}
+We present a three-frontier automated discovery and falsification pipeline that subjects candidate modifications of General Relativity (GR) to symbolic frame-collapse elimination, curved-spacetime Arnowitt--Deser--Misner (ADM) Hamiltonian ghost audits, live INSPIRE-HEP literature deduplication, and real astrophysical data constraints. Across 450 generated models (60 bootstrap, 150 Round~1/2, and 240 Round~3 evolved candidates), we isolate and promote three distinct, research-grade theoretical candidates:
+(i) \textbf{Horizon-Decohered Prony Memory Gravity (HDPMG)}, a causal second-order susceptibility model ($\mathrm{Re}(s_\pm)\le -0.05\,\Omega_* < 0$) that fits the 175-galaxy SPARC catalog (3,389 radial points) with Radial Acceleration Relation (RAR) scatter $0.19425\;\mathrm{dex}$ and median per-galaxy $\chi^2_{\nu}=1.424$ (vs.\ $0.53069\;\mathrm{dex}$ / $\chi^2_\nu=12.572$ for Newtonian baryons and $0.52362\;\mathrm{dex}$ for unscreened linear Prony memory \texttt{MEM-014-33358b92}), satisfies Cassini/Pitjeva Saturn bounds ($|\Delta g/g_N|=3.02\times 10^{-11} < 10^{-10}$), passes all 297 distance-measured GWOSC O1--O4 events ($|\delta\phi|<1.19\times 10^{-15}\;\mathrm{rad}$, $|c_{\mathrm{GW}}/c-1|=6.88\times 10^{-37}$), and predicts a $95.0\;\mathrm{kpc}$ Bullet-Cluster gravitational memory wake offset;
+(ii) \textbf{Parity-Violating Dual-Proca Metric-Affine Gravity (PV-DP-MAG)}, exemplified by \texttt{MAG-010-296a64b1}, where an exact $11\times 11$ SymPy Bianchi-I ADM proof demonstrates that eliminating non-minimal $R(T_\mu Q^\mu)$ couplings preserves primary Proca constraints $\Pi^0_T\equiv\Pi^0_Q\equiv 0$ (velocity Hessian rank $9$ vs.\ Boulware--Deser rank $10$, yielding $8$ ghost-free curved-spacetime degrees of freedom) with two massive spin-1 eigenmodes ($\hat{m}_0^2=2.038$, $\hat{m}_1^2=7.215$), bounded by E\"ot-Wash at $\lambda_{\max}=97.26\;\mu\mathrm{m}$ ($M_{*,\min}=0.755\;\mathrm{meV}$) and predicting a parity-violating fermion spin coupling $|g_V g_A|=4.96\times 10^{-2}$; and
+(iii) \textbf{Emergent 4D Quantum Geometry under Negative Forman-Ricci Flow}, exemplified by \texttt{DSC-003-c8e35ceb}, which exhibits finite-size continuum convergence from $L=4$ ($64$ nodes) to $L=16$ ($4,096$ nodes) with UV-to-IR spectral dimension flow $d_s(1.0)=1.6748 \to d_s^{\mathrm{IR}}=4.2077\pm 0.0166$, fractional defect attraction $\Delta d/d_0=0.597\pm 0.020$, and an upward-shifted $4,096$-node Euclidean massless propagator exponent $\eta=1.717\pm 0.092$ (vs.\ $\eta_{\mathrm{ctrl}}=1.084$ on the 3D torus).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Automated Falsification Architecture}
+
+Theoretical extensions of General Relativity (GR) frequently fail for one of two reasons: hidden mathematical equivalence to GR + minimal matter under field redefinitions, or perturbative ghost/tachyonic instabilities that only appear on curved backgrounds or in multi-field auxiliary sectors. To systematically explore blind spots across nonlocal memory gravity \cite{Deser:2007jk,Maggiore:2014sia}, metric-affine gravity (MAG) \cite{Percacci:2020ddy,Barker:2025xzd}, and emergent discrete spacetime \cite{Ambjorn:2005db}, we deployed an automated generate-and-falsify pipeline (\texttt{frontier\_generator.py} $\to$ \texttt{equivalence\_killer.py} $\to$ \texttt{anomaly\_predictor.py} $\to$ \texttt{research\_grade\_validator.py}).
+
+Every candidate passes seven non-negotiable gates: (1) right-half-plane causal Nyquist and real-axis stability; (2) rejection of local auxiliary-scalar reductions; (3) symbolic projective and Weyl frame-collapse invariance; (4) exact 4-field SymPy Minkowski Proca dispersion $\det(m^2 \mathbf{K}_4 + \mathbf{H}_4)=0$; (5) curved-background ADM Boulware--Deser constraint preservation; (6) graph null-model separation and UV-to-IR heat-kernel spectral dimension flow; and (7) live INSPIRE-HEP REST API deduplication. In Round~3 (240 candidates, seed 4001), 59 survived (46 \texttt{MEM-*}, 6 \texttt{MAG-*}, 7 \texttt{DSC-*}), 163 were killed into \texttt{DEAD\_ENDS.md}, and 18 known dead-end hashes were skipped.
+
+\section{Frontier 1: Horizon-Decohered Prony Memory Gravity vs.\ SPARC, GWOSC, and Solar System}
+
+Linear nonlocal memory kernels with fractional power-law tails ($\tau^{\beta-1}e^{-\mu\tau}$) are ruled out at cosmological scales by LIGO/Virgo inspiral dephasing, whereas damped oscillatory Prony kernels ($\tilde{K}\propto \omega^{-2}$) satisfy LIGO bounds at galactic frequencies $\Omega_*\sim 10^{-15}\;\mathrm{rad/s}$. However, testing the top Round~3 linear Prony survivor \texttt{MEM-014-33358b92} against the 175-galaxy SPARC catalog \cite{Lelli:2016zqa,McGaugh:2016leg} ($3,389$ radial points with $V_{\mathrm{bar}}^2>0$, using signed $V|V|$ and $\Upsilon_{\mathrm{disk}}=0.50$, $\Upsilon_{\mathrm{bul}}=0.70$) shows that a constant susceptibility $g_{\mathrm{eff}}/g_N = (1+\tilde{K}(0))^{-1}$ fails to reproduce the Radial Acceleration Relation (RAR), yielding $0.52362\;\mathrm{dex}$ scatter vs.\ $0.53069\;\mathrm{dex}$ for Newtonian baryons alone.
+
+To bridge causal Prony memory to galactic phenomenology without violating Solar System ephemerides, we formulate \textbf{Horizon-Decohered Prony Memory Gravity (HDPMG)}, in which the retarded memory acceleration $\mathbf{g}_{\mathrm{mem}}$ obeys a causal second-order susceptibility equation:
+\begin{equation}
+\left[\left(\partial_t + \gamma(g_N)\right)^2 + \omega_0^2 \Omega_*^2\right]\mathbf{g}_{\mathrm{mem}} = \kappa_m \Omega_*^2 \mathbf{g}_N,
+\label{eq:hdpmg}
+\end{equation}
+with $\gamma(g_N)=\Omega_*[\alpha_{\mathrm{IR}} + (g_N/a_0)^{1/4} + g_N/a_0]$, $\Omega_* = 10^{-15}\;\mathrm{rad/s}$, and $(\alpha_{\mathrm{IR}},\omega_0)=(0.05,0.05)$. Everywhere on the manifold, the Laplace poles $s_\pm = -\gamma(g_N) \pm i\omega_0\Omega_*$ satisfy $\mathrm{Re}(s_\pm)\le -0.05\,\Omega_* < 0$, guaranteeing causal retarded propagation and zero Ostrogradsky ghosts.
+
+Fitting only the two universal constants $(a_0,\kappa_m)$ across all 3,389 SPARC points yields $a_0 = 4.861\times 10^{-10}\;\mathrm{m\,s^{-2}}$ and $\kappa_m = 0.54292$. As summarized in Table~\ref{tab:sparc} and Fig.~\ref{fig:hdpmg}(a--b), HDPMG reduces the RAR scatter to $0.19425\;\mathrm{dex}$ and median per-galaxy $\chi^2_\nu$ (with $10\%$ distance/inclination floor) to $1.424$, outperforming both Newtonian baryons ($12.572$) and the static MOND RAR baseline ($1.579$). Crucially, at high accelerations ($g_N\gg a_0$), the quadratic Prony damping $\gamma^2 \propto g_N^2$ suppresses $\Delta g/g_N \propto (a_0/g_N)^2$: at Saturn ($9.537\;\mathrm{AU}$), HDPMG predicts $|\Delta g/g_N| = 3.02\times 10^{-11}$, passing the Cassini/Pitjeva bound ($<10^{-10}$), whereas unscreened simple-$\mu$ MOND fails by orders of magnitude (Fig.~\ref{fig:hdpmg}(c)). Across all $297$ unique gravitational-wave events with luminosity distances in the public GWOSC O1--O4 catalog (up to $D_L=9,000\;\mathrm{Mpc}$), HDPMG produces $|\delta\phi_{\max}| = 1.19\times 10^{-15}\;\mathrm{rad}$ and $|c_{\mathrm{GW}}/c-1| = 6.88\times 10^{-37}$ at $100\;\mathrm{Hz}$ \cite{LIGOScientific:2017zic}. Finally, integrating Eq.~\eqref{eq:hdpmg} in 1D+time for two colliding $5\times 10^{13}\,M_\odot$ gas subclusters shocked at $x=0$ reveals a retarded memory wake peaking at $x=200.0\;\mathrm{kpc}$ vs.\ $105.0\;\mathrm{kpc}$ for the shocked gas---a $\Delta x = 95.0\;\mathrm{kpc}$ Bullet-Cluster-like offset without collisionless dark matter particles (Fig.~\ref{fig:hdpmg}(d)).
+
+\begin{table}[t]
+\caption{SPARC 175-galaxy ($3,389$ points) benchmark comparison with fixed $\Upsilon_{\mathrm{disk}}=0.50$, $\Upsilon_{\mathrm{bul}}=0.70$.}
+\label{tab:sparc}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Model & RAR RMS [dex] & Global $\chi^2_{\nu,\mathrm{10\%}}$ & Med.\ Gal.\ $\chi^2_{\nu,\mathrm{10\%}}$ \\
+\midrule
+Newtonian Baryons & 0.53069 & 13.086 & 12.572 \\
+Linear Prony (\texttt{MEM-014}) & 0.52362 & 12.815 & 12.253 \\
+Static RAR / MOND & 0.19886 & 3.211 & 1.579 \\
+\textbf{Covariant HDPMG} & \textbf{0.19425} & \textbf{2.857} & \textbf{1.424} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig1_hdpmg_sparc_wake.pdf}
+\caption{(a) 175-galaxy SPARC Radial Acceleration Relation ($3,389$ points) with HDPMG fit ($0.19425\;\mathrm{dex}$). (b) Representative SPARC rotation curves. (c) Solar System screening vs.\ Cassini/Pitjeva Saturn bound and GWOSC O1--O4 constraints. (d) 1D+time Bullet-Cluster causal Prony memory wake ($\Delta x = 95.0\;\mathrm{kpc}$).}
+\label{fig:hdpmg}
+\end{figure*}
+
+\section{Frontier 2: Curved-Spacetime ADM Ghost Theorem and Parity-Violating Dual-Proca MAG}
+
+In 4D Metric-Affine Gravity, many Lagrangians that appear ghost- and tachyon-free around flat Minkowski space harbor a hidden Boulware--Deser ghost on curved backgrounds when non-minimal couplings of the form $\alpha_{RTQ} R (T_\mu Q^\mu)$ are present. Using SymPy, we constructed the exact $11\times 11$ velocity kinetic Hessian $K_{\mathrm{Bianchi}}$ for the anisotropic Bianchi-I metric $ds^2 = -dt^2 + \sum_{i=1}^3 a_i(t)^2 (dx^i)^2$ coupled to homogeneous torsion and non-metricity vectors $T_\mu(t), Q_\mu(t)$. For $\alpha_{RTQ}\neq 0$, integration by parts of $\ddot{a}_i$ generates mixed $(\dot{a}_i, \dot{T}_0, \dot{Q}_0)$ kinetic terms, raising $\mathrm{rank}(K_{\mathrm{Bianchi}})$ from $9$ to $10$ and exciting a ghost. Setting $\alpha_{RTQ}=0$ restores the primary Proca constraints $\Pi^0_T \equiv 0$, $\Pi^0_Q \equiv 0$ identically, preserving $\mathrm{rank}(K_{\mathrm{Bianchi}})=9$ ($2$ tensor gravitons + $6$ massive Proca modes = $8$ healthy curved-spacetime degrees of freedom).
+
+Enforcing this curved-spacetime ADM gate in \texttt{equivalence\_killer.py} isolates \textbf{\texttt{MAG-010-296a64b1}}, a parity-violating dual-Proca hybrid with kinetic terms $(k_T, k_Q)=(0.36, 1.278)$, vector cross-coupling $-1.481\,T_\mu Q^\mu$, pure-tensor coupling $-0.266\,q_{\alpha\beta\gamma}\bar{Q}^{\alpha\beta\gamma}$, and parity-odd couplings $+0.834\,S_\mu Q^\mu - 0.580\,S_\mu \tilde{Q}^\mu$. Eliminating auxiliary $(S_\mu,\tilde{Q}_\mu)$ yields two tachyon-free massive spin-1 eigenmodes:
+\begin{equation}
+\hat{m}_0^2 = 2.0376, \quad \hat{m}_1^2 = 7.2149,
+\end{equation}
+with spin-independent Yukawa couplings $\alpha_{MM}^{(0)} = 0.00266$, $\alpha_{MM}^{(1)} = 0.10647$. Comparison with E\"ot-Wash torsion-balance bounds \cite{Kapner:2006si} (Fig.~\ref{fig:mag}(a)) restricts the Yukawa range to $\lambda_{\max} = 97.26\;\mu\mathrm{m}$, corresponding to a minimum MAG mass scale $M_{*,\min} = 0.755\;\mathrm{meV}$. Crucially, because $S_\mu$ couples to the Dirac axial current $g_{A0} J_5^\mu S_\mu$ ($g_{A0}=3/16$), integrating out $S_\mu$ transmutes the parity-odd $S_\mu Q^\mu$ mixing into a falsifiable monopole--dipole spin fifth force with dimensionless coupling product $|g_V^{(1)} g_A^{(1)}| = 4.958\times 10^{-2}$ (or $\sim 10^{-16}$ under TeV-scale fermion suppression), testable by polarized torsion-pendulum experiments \cite{Heckel:2008hw} (Fig.~\ref{fig:mag}(b)).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig2_pv_mag_exclusion.pdf}
+\caption{(a) Spin-independent Yukawa exclusion plane for \texttt{MAG-010-296a64b1} vs.\ E\"ot-Wash bounds ($\lambda_{\max}=97.26\;\mu\mathrm{m}$, $M_{*,\min}=0.755\;\mathrm{meV}$). (b) Parity-violating monopole--dipole spin fifth-force coupling $|g_V g_A|/(\hbar c)$ vs.\ polarized torsion-pendulum limits.}
+\label{fig:mag}
+\end{figure*}
+
+\section{Frontier 3: Emergent 4D Geometry from Negative Forman-Ricci Flow ($N=64 \to 4,096$)}
+
+Evolutionary search on 3D periodic cubic lattices seeded with two antipodal clique defects consistently selected \textbf{negative Forman-Ricci curvature bias} (\texttt{DSC-003-c8e35ceb}: $\text{bias}=-1.151$, $\text{thresh}=1.644$, $p_{\mathrm{prune}}=0.505$). Scaling intensively from $L=4$ ($64$ nodes) up to $L=16$ ($4,096$ nodes) at fixed per-vertex rewrite density ($3.75$ updates/node) demonstrates robust continuum convergence (Table~\ref{tab:dsc} and Fig.~\ref{fig:dsc}(a)): the antipodal geodesic distance contracts by a nearly scale-invariant fraction $\Delta d/d_0 = 0.597 \pm 0.020$ at $L=16$, while the normalized Laplacian heat-kernel spectral dimension flows smoothly from $d_s(\tau=1.0)=1.6748$ in the UV to an IR plateau $d_s^{\mathrm{IR}}=4.2077 \pm 0.0166$ (converged within $0.001$ between $L=12$ and $L=16$).
+
+Solving the sparse discrete Poisson equation $L_{\mathrm{comb}}\phi = -\rho$ for a point defect on the $4,096$-node complex via conjugate gradients (Fig.~\ref{fig:dsc}(b)) reveals that the Euclidean massless propagator $G_E(r)\propto r^{-\eta}$ shifts from the 3D torus control value $\eta_{\mathrm{ctrl}}=1.0836$ ($1/r$) up to $\eta = 1.7172 \pm 0.0921$, quantitatively tracking the emergent 4D dimensional flow ($1/r^2$ limit). Finally, a 5-point ablation on $L=12$ (Fig.~\ref{fig:dsc}(c)) confirms a sharp phase transition at zero curvature bias: negative bias ($\le -0.7$) drives emergent 4D geometry ($d_s^{\mathrm{IR}}\approx 4.22$, $\Delta d/d_0=0.556$), whereas positive bias ($+0.7,+1.4$) freezes attraction ($\Delta d/d_0=0.056$) and collapses $d_s^{\mathrm{IR}}\to 2.84$.
+
+\begin{table}[t]
+\caption{Intensive finite-size continuum scaling of \texttt{DSC-003-c8e35ceb} across $L=4,8,12,16$.}
+\label{tab:dsc}
+\begin{tabular}{ccccc}
+\toprule
+$L$ ($N$) & $\Delta d / d_0$ & $d_s^{\mathrm{UV}}$ ($\tau=1$) & $d_s^{\mathrm{IR}}$ peak & $d_H$ \\
+\midrule
+4 (64) & $0.500 \pm 0.000$ & 1.6732 & $3.5629 \pm 0.0426$ & 1.807 \\
+8 (512) & $0.533 \pm 0.041$ & 1.6756 & $4.1691 \pm 0.0349$ & 2.584 \\
+12 (1,728) & $0.600 \pm 0.042$ & 1.6757 & $4.2089 \pm 0.0130$ & 2.826 \\
+16 (4,096) & $0.597 \pm 0.020$ & 1.6748 & $4.2077 \pm 0.0166$ & 2.941 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{figures/fig3_discrete_4d_emergence.pdf}
+\caption{(a) Finite-size scaling of $d_s(\tau)$ for \texttt{DSC-003-c8e35ceb} across $L=4..16$ ($N=64..4,096$). (b) $4,096$-node Euclidean massless propagator $G_E(r)$ ($\eta=1.7172$ vs.\ 3D torus $\eta=1.0836$). (c) $L=12$ phase diagram vs.\ Forman-Ricci curvature bias.}
+\label{fig:dsc}
+\end{figure*}
+
+\section{Falsifiability, Theoretical Limitations, and Data Availability}
+
+By coupling automated symbolic elimination with real astronomical catalogs and finite-size lattice scaling, we elevated three distinct modified-gravity candidates to falsifiable research proposals: HDPMG ($\Delta x = 95\;\mathrm{kpc}$ Bullet-Cluster wake and $0.194\;\mathrm{dex}$ SPARC RAR), PV-DP-MAG \texttt{MAG-010-296a64b1} (8 curved-spacetime DOFs and parity-violating spin fifth force below $97.3\;\mu\mathrm{m}$), and negative Forman-Ricci flow \texttt{DSC-003-c8e35ceb} ($4,096$-node $d_s\approx 4.21$ and $\eta=1.72$ propagator).
+
+Three well-defined theoretical questions remain open for follow-up work: (i) formulating a fully covariant nonlinear relativistic action for HDPMG whose weak-field limit reproduces Eq.~\eqref{eq:hdpmg}; (ii) extending the Bianchi-I ADM proof of \texttt{MAG-010-296a64b1} to include spin-2 and spin-3 pure-tensor perturbations ($q_{\alpha\beta\gamma}, \bar{Q}_{\alpha\beta\gamma}$); and (iii) performing Lorentzian Wick rotation or causal-set embedding on \texttt{DSC-003-c8e35ceb} beyond Euclidean $4,096$-node complexes.
+
+\paragraph*{Data and Code Availability.}
+All symbolic SymPy proofs, evolutionary discovery generators, equivalence-killer gates, SPARC/GWOSC validation scripts, and figure-reproduction pipelines are maintained by \textbf{ofraMesseJ} (\href{https://oframessej.com/monographs/gravity-discovery-lab.html}{oframessej.com/monographs/gravity-discovery-lab.html}; repo: \href{https://github.com/ofraMesseJ/Gravity-Discovery-Lab}{github.com/ofraMesseJ/Gravity-Discovery-Lab}; contact: \href{mailto:research@oframessej.com}{\texttt{research@oframessej.com}}).
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}

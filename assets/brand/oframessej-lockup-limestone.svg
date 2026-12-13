@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" fill="none" role="img" aria-label="ofraMesseJ">
+  <g transform="translate(24 40) scale(1.0)">
+    <path d="M 16,104 L 16,58 A 42,42 0 0 1 58,16 L 66,16 L 66,35 L 58,35 A 23,23 0 0 0 35,58 L 35,104 Z" fill="#11100E"/>
+    <path d="M 104,16 L 104,62 A 42,42 0 0 1 62,104 L 54,104 L 54,85 L 62,85 A 23,23 0 0 0 85,62 L 85,16 Z" fill="#11100E"/>
+    <circle cx="60" cy="60" r="10" fill="#B87814"/>
+  </g>
+  <text x="176" y="132" fill="#11100E" font-family="OfraArchitect, -apple-system, sans-serif" font-size="94" font-weight="400" letter-spacing="-1.8">ofraMesseJ</text>
+</svg>

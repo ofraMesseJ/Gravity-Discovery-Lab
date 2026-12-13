@@ -1,0 +1,8 @@
+sympy>=1.13
+numpy>=2.0
+scipy>=1.14
+networkx>=3.4
+requests>=2.32
+matplotlib>=3.9
+# Optional for higher-precision discrete optimal-transport curvature:
+# GraphRicciCurvature>=0.5.3.2

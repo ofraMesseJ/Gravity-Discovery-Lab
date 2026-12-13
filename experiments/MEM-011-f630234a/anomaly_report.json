@@ -1,0 +1,74 @@
+{
+  "id": "MEM-011-f630234a",
+  "frontier": "memory_gravity",
+  "kernel_type": "fractional_prony",
+  "ligo_400mpc_astro_benchmark": {
+    "omega_star_rad_s": 1e-16,
+    "max_aligned_dephasing_rad": 1904.8468977999719,
+    "delta_vg_over_c_100hz": 1.2032739923822887e-16,
+    "killed_by_gwtc_3sigma": true
+  },
+  "gwtc_3sigma_bound": {
+    "omega_star_max_rad_s": 1e-18,
+    "max_aligned_dephasing_at_bound_rad": 47.84759076686787,
+    "delta_vg_over_c_100hz_at_bound": 3.0224876148534156e-18
+  },
+  "galactic_rotation_mimicry": {
+    "omega_gal_rad_s": 1e-15,
+    "g_eff_ratio_at_bound": 1.00105,
+    "galactic_v_circ_boost_at_bound": 1.00052,
+    "ir_static_g_eff_ratio": 1.07252
+  },
+  "ringdown_tail": {
+    "tail_regime": "anomalous_fractional_power_law",
+    "power_law_exponent": -1.8,
+    "exponential_cutoff_rate_dimless": 1.406,
+    "comparison_to_gr_price_tail": "t^(-1.800) * exp(-1.406*Omega_* * t) vs GR t^-3"
+  },
+  "sample_dephasing_hz": [
+    {
+      "f_hz": 10.0,
+      "delta_phi_at_bound_rad": -15.00457
+    },
+    {
+      "f_hz": 17.94,
+      "delta_phi_at_bound_rad": -9.7579
+    },
+    {
+      "f_hz": 32.17,
+      "delta_phi_at_bound_rad": -4.4425
+    },
+    {
+      "f_hz": 58.48,
+      "delta_phi_at_bound_rad": 0.59042
+    },
+    {
+      "f_hz": 104.9,
+      "delta_phi_at_bound_rad": 4.21753
+    },
+    {
+      "f_hz": 188.15,
+      "delta_phi_at_bound_rad": 4.89291
+    },
+    {
+      "f_hz": 342.0,
+      "delta_phi_at_bound_rad": -0.67736
+    },
+    {
+      "f_hz": 613.43,
+      "delta_phi_at_bound_rad": -17.98348
+    },
+    {
+      "f_hz": 1100.31,
+      "delta_phi_at_bound_rad": -57.32593
+    },
+    {
+      "f_hz": 2000.0,
+      "delta_phi_at_bound_rad": -139.73282
+    }
+  ],
+  "plot_file": "gw_dispersion.png",
+  "overall_rank": 2,
+  "in_top_n": true,
+  "survival_score": 98.73
+}

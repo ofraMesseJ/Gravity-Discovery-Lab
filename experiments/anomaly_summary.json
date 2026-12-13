@@ -1,0 +1,23 @@
+[
+  {
+    "id": "MAG-010-296a64b1",
+    "frontier": "metric_affine_hybrid",
+    "overall_rank": 1,
+    "in_top_n": true,
+    "survival_score": 100.0
+  },
+  {
+    "id": "MEM-077-a4f171ce",
+    "frontier": "memory_gravity",
+    "overall_rank": 2,
+    "in_top_n": true,
+    "survival_score": 98.84
+  },
+  {
+    "id": "DSC-003-c8e35ceb",
+    "frontier": "discrete_spacetime",
+    "overall_rank": 46,
+    "in_top_n": false,
+    "survival_score": 77.08
+  }
+]

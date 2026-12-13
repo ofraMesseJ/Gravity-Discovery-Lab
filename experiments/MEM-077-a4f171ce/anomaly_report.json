@@ -1,0 +1,74 @@
+{
+  "id": "MEM-077-a4f171ce",
+  "frontier": "memory_gravity",
+  "kernel_type": "fractional_prony",
+  "ligo_400mpc_astro_benchmark": {
+    "omega_star_rad_s": 1e-16,
+    "max_aligned_dephasing_rad": 52.288776268428165,
+    "delta_vg_over_c_100hz": 4.046354390972049e-18,
+    "killed_by_gwtc_3sigma": true
+  },
+  "gwtc_3sigma_bound": {
+    "omega_star_max_rad_s": 3.3287188482462112e-18,
+    "max_aligned_dephasing_at_bound_rad": 2.9999999999972946,
+    "delta_vg_over_c_100hz_at_bound": 2.3215427935411185e-19
+  },
+  "galactic_rotation_mimicry": {
+    "omega_gal_rad_s": 1e-15,
+    "g_eff_ratio_at_bound": 1.00041,
+    "galactic_v_circ_boost_at_bound": 1.0002,
+    "ir_static_g_eff_ratio": 1.06569
+  },
+  "ringdown_tail": {
+    "tail_regime": "anomalous_fractional_power_law",
+    "power_law_exponent": -1.84,
+    "exponential_cutoff_rate_dimless": 0.477,
+    "comparison_to_gr_price_tail": "t^(-1.840) * exp(-0.477*Omega_* * t) vs GR t^-3"
+  },
+  "sample_dephasing_hz": [
+    {
+      "f_hz": 10.0,
+      "delta_phi_at_bound_rad": -0.99234
+    },
+    {
+      "f_hz": 17.94,
+      "delta_phi_at_bound_rad": -0.63802
+    },
+    {
+      "f_hz": 32.17,
+      "delta_phi_at_bound_rad": -0.28574
+    },
+    {
+      "f_hz": 58.48,
+      "delta_phi_at_bound_rad": 0.04171
+    },
+    {
+      "f_hz": 104.9,
+      "delta_phi_at_bound_rad": 0.27287
+    },
+    {
+      "f_hz": 188.15,
+      "delta_phi_at_bound_rad": 0.31177
+    },
+    {
+      "f_hz": 342.0,
+      "delta_phi_at_bound_rad": -0.04553
+    },
+    {
+      "f_hz": 613.43,
+      "delta_phi_at_bound_rad": -1.13569
+    },
+    {
+      "f_hz": 1100.31,
+      "delta_phi_at_bound_rad": -3.58952
+    },
+    {
+      "f_hz": 2000.0,
+      "delta_phi_at_bound_rad": -8.69322
+    }
+  ],
+  "plot_file": "gw_dispersion.png",
+  "overall_rank": 2,
+  "in_top_n": true,
+  "survival_score": 98.84
+}

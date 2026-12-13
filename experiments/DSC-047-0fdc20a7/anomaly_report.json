@@ -1,0 +1,88 @@
+{
+  "id": "DSC-047-0fdc20a7",
+  "frontier": "discrete_spacetime",
+  "genome": {
+    "curvature_rewire_bias": -1.405,
+    "triangle_birth_threshold": 4.728,
+    "high_degree_prune_prob": 0.246,
+    "steps": 22,
+    "estimator_v": 2
+  },
+  "lattice_scale": "8x8x8 (512 nodes)",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "separation_scaling": [
+    {
+      "initial_dist": 4,
+      "final_dist_mean": 3.4,
+      "final_dist_std": 0.49,
+      "contraction_mean": 0.6,
+      "contraction_std": 0.49,
+      "raw_final_dists": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "initial_dist": 6,
+      "final_dist_mean": 4.2,
+      "final_dist_std": 0.4,
+      "contraction_mean": 1.8,
+      "contraction_std": 0.4,
+      "raw_final_dists": [
+        4,
+        5,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "initial_dist": 8,
+      "final_dist_mean": 4.6,
+      "final_dist_std": 0.49,
+      "contraction_mean": 3.4,
+      "contraction_std": 0.49,
+      "raw_final_dists": [
+        5,
+        5,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "initial_dist": 12,
+      "final_dist_mean": 5.6,
+      "final_dist_std": 0.49,
+      "contraction_mean": 6.4,
+      "contraction_std": 0.49,
+      "raw_final_dists": [
+        5,
+        6,
+        6,
+        6,
+        5
+      ]
+    }
+  ],
+  "monotonic_contraction_with_d0": true,
+  "spectral_dimension_flow": {
+    "ds_uv_tau1": 1.8322,
+    "ds_ir_peak_mesoscopic": 4.3226,
+    "rw_ds_mean_5seeds": 3.1087,
+    "uv_to_ir_increase": true
+  },
+  "plot_file": "discrete_scaling.png",
+  "overall_rank": 34,
+  "in_top_n": false,
+  "survival_score": 77.59
+}

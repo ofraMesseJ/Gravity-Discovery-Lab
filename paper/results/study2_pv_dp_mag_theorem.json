@@ -1,0 +1,40 @@
+{
+  "bianchi_i_adm_theorem": {
+    "hessian_dim": 11,
+    "rank_without_RTQ": 9,
+    "rank_with_RTQ": 10,
+    "pi_T0_without_RTQ": "0",
+    "pi_Q0_without_RTQ": "0",
+    "curved_spacetime_propagating_dofs_without_RTQ": 8
+  },
+  "champion_id": "MAG-010-296a64b1",
+  "champion_coeffs": {
+    "R": 1.0,
+    "S_dot_Q": 0.834,
+    "q_dot_Qb": -0.266,
+    "T_dot_Q": -1.481,
+    "S_dot_Qt": -0.58,
+    "Kin_Q": 1.278,
+    "Qt_sq": -0.691,
+    "Kin_T": 0.36,
+    "Q_sq": -2.79
+  },
+  "proca_modes": [
+    {
+      "mode_index": 0,
+      "m_hat_sq": 2.037648,
+      "m_hat": 1.427462,
+      "alpha_mm": 0.002659,
+      "parity_violating_gv_ga": 0.001287
+    },
+    {
+      "mode_index": 1,
+      "m_hat_sq": 7.214948,
+      "m_hat": 2.686065,
+      "alpha_mm": 0.106471,
+      "parity_violating_gv_ga": 0.049575
+    }
+  ],
+  "eot_wash_lambda_max_um": 97.264,
+  "eot_wash_m_star_min_meV": 0.7553
+}

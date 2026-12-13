@@ -1,0 +1,1824 @@
+[
+  {
+    "id": "MEM-011-f630234a",
+    "signature_hash": "f630234a",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.731,
+          "beta": 0.8,
+          "mu": 1.406
+        },
+        {
+          "kind": "prony",
+          "c": 1.112,
+          "alpha": 1.916,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.85105213/(s + 1.406)**0.8 + (1.112*s + 2.130592)/(s + 1.916)**2",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.93239,
+      "k_tilde_0": -0.06761,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 98.73
+  },
+  {
+    "id": "MEM-046-942b649e",
+    "signature_hash": "942b649e",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.301,
+          "beta": 0.315,
+          "mu": 1.52
+        },
+        {
+          "kind": "prony",
+          "c": -0.26,
+          "alpha": 0.458,
+          "omega": 0.811
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.26*s - 0.11908)/((s + 0.458)**2 + 0.657721) + 0.855518153/(s + 1.52)**0.315",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.00227,
+      "k_tilde_0": 0.61253,
+      "nyquist_winding": -0.00039,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 92.4
+  },
+  {
+    "id": "MEM-042-86524666",
+    "signature_hash": "86524666",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.147,
+          "beta": 0.496,
+          "mu": 0.62
+        },
+        {
+          "kind": "prony",
+          "c": 0.209,
+          "alpha": 1.659,
+          "omega": 3.053
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.209*s + 0.346731)/((s + 1.659)**2 + 9.320809) - 0.2626155/(s + 0.62)**0.496",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.69583,
+      "k_tilde_0": -0.30417,
+      "nyquist_winding": 1e-05,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 92.08
+  },
+  {
+    "id": "MEM-001-dd5f9c44",
+    "signature_hash": "dd5f9c44",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.694,
+          "beta": 0.796,
+          "mu": 1.898
+        },
+        {
+          "kind": "prony",
+          "c": 0.948,
+          "alpha": 2.383,
+          "omega": 1.866
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.948*s + 2.259084)/((s + 2.383)**2 + 3.481956) + 0.811115276/(s + 1.898)**0.796",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.73364,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 91.54
+  },
+  {
+    "id": "MEM-040-ba77e48f",
+    "signature_hash": "ba77e48f",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 1.025,
+          "beta": 0.827,
+          "mu": 1.69
+        },
+        {
+          "kind": "prony",
+          "c": 0.378,
+          "alpha": 1.526,
+          "omega": 0.0
+        },
+        {
+          "kind": "prony",
+          "c": -0.304,
+          "alpha": 2.316,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.304*s - 0.704064)/(s + 2.316)**2 + (0.378*s + 0.576828)/(s + 1.526)**2 + 1.16360255/(s + 1.69)**0.827",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.8704,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 90.69
+  },
+  {
+    "id": "MEM-026-6fb2f4d5",
+    "signature_hash": "6fb2f4d5",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.425,
+          "alpha": 0.496,
+          "omega": 3.511
+        },
+        {
+          "kind": "prony",
+          "c": -0.198,
+          "alpha": 2.78,
+          "omega": 3.999
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.198*s - 0.55044)/((s + 2.78)**2 + 15.992001) + (0.425*s + 0.2108)/((s + 0.496)**2 + 12.327121)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.99228,
+      "k_tilde_0": -0.00644,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 89.87
+  },
+  {
+    "id": "MEM-000-4a2b2543",
+    "signature_hash": "4a2b2543",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.3,
+          "alpha": 0.523,
+          "omega": 3.9
+        },
+        {
+          "kind": "prony",
+          "c": 0.093,
+          "alpha": 2.742,
+          "omega": 1.277
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.093*s + 0.255006)/((s + 2.742)**2 + 1.630729) + (0.3*s + 0.1569)/((s + 0.523)**2 + 15.21)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.03801,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 89.27
+  },
+  {
+    "id": "MEM-009-a2455dee",
+    "signature_hash": "a2455dee",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.514,
+          "beta": 0.431,
+          "mu": 1.583
+        },
+        {
+          "kind": "prony",
+          "c": 1.132,
+          "alpha": 2.263,
+          "omega": 1.868
+        }
+      ]
+    },
+    "laplace_kernel_str": "1.056632884/(s + 1.583)**0.431 + (1.132*s + 2.561716)/((s + 2.263)**2 + 3.489424)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.00029,
+      "k_tilde_0": 1.16437,
+      "nyquist_winding": -8e-05,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 89.24
+  },
+  {
+    "id": "MEM-013-ca3eef58",
+    "signature_hash": "ca3eef58",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.49,
+          "beta": 0.339,
+          "mu": 1.779
+        },
+        {
+          "kind": "prony",
+          "c": 0.594,
+          "alpha": 2.207,
+          "omega": 1.11
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.594*s + 1.310958)/((s + 2.207)**2 + 1.2321) + 1.28979466/(s + 1.779)**0.339",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.00216,
+      "k_tilde_0": 1.2758,
+      "nyquist_winding": -0.0004,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.79
+  },
+  {
+    "id": "MEM-044-dd8c4d35",
+    "signature_hash": "dd8c4d35",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 1.127,
+          "beta": 0.622,
+          "mu": 1.883
+        },
+        {
+          "kind": "prony",
+          "c": -0.174,
+          "alpha": 2.385,
+          "omega": 0.0
+        },
+        {
+          "kind": "prony",
+          "c": 0.562,
+          "alpha": 0.745,
+          "omega": 0.997
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.174*s - 0.41499)/(s + 2.385)**2 + (0.562*s + 0.41869)/((s + 0.745)**2 + 0.994009) + 1.623788362/(s + 1.883)**0.622",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.00001,
+      "k_tilde_0": 1.29273,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.72
+  },
+  {
+    "id": "MEM-010-a94ce414",
+    "signature_hash": "a94ce414",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.062,
+          "beta": 0.153,
+          "mu": 0.723
+        },
+        {
+          "kind": "prony",
+          "c": -0.293,
+          "alpha": 1.545,
+          "omega": 3.164
+        },
+        {
+          "kind": "prony",
+          "c": 1.101,
+          "alpha": 0.591,
+          "omega": 3.932
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.293*s - 0.452685)/((s + 1.545)**2 + 10.010896) - 0.37769563/(s + 0.723)**0.153 + (1.101*s + 0.650691)/((s + 0.591)**2 + 15.460624)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.60773,
+      "k_tilde_0": -0.39227,
+      "nyquist_winding": 0.00175,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.36
+  },
+  {
+    "id": "MEM-012-203dcddb",
+    "signature_hash": "203dcddb",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.718,
+          "alpha": 0.706,
+          "omega": 2.117
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.718*s + 0.506908)/((s + 0.706)**2 + 4.481689)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.10179,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.15
+  },
+  {
+    "id": "MEM-024-92a76fe6",
+    "signature_hash": "92a76fe6",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.419,
+          "alpha": 2.764,
+          "omega": 3.547
+        },
+        {
+          "kind": "prony",
+          "c": 0.436,
+          "alpha": 0.748,
+          "omega": 2.384
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.419*s + 1.158116)/((s + 2.764)**2 + 12.581209) + (0.436*s + 0.326128)/((s + 0.748)**2 + 5.683456)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.10951,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.03
+  },
+  {
+    "id": "MEM-003-a255678e",
+    "signature_hash": "a255678e",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.061,
+          "beta": 0.419,
+          "mu": 1.476
+        }
+      ]
+    },
+    "laplace_kernel_str": "0.129045256/(s + 1.476)**0.419",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.00005,
+      "k_tilde_0": 0.10962,
+      "nyquist_winding": -1e-05,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 88.02
+  },
+  {
+    "id": "MEM-031-7c08905c",
+    "signature_hash": "7c08905c",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": -0.209,
+          "alpha": 2.173,
+          "omega": 0.204
+        },
+        {
+          "kind": "prony",
+          "c": -0.45,
+          "alpha": 2.902,
+          "omega": 2.977
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.45*s - 1.3059)/((s + 2.902)**2 + 8.862529) + (-0.209*s - 0.454157)/((s + 2.173)**2 + 0.041616)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.82911,
+      "k_tilde_0": -0.17089,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 87.08
+  },
+  {
+    "id": "MEM-005-9056055f",
+    "signature_hash": "9056055f",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.988,
+          "alpha": 2.421,
+          "omega": 3.649
+        },
+        {
+          "kind": "prony",
+          "c": 0.689,
+          "alpha": 1.878,
+          "omega": 3.866
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.689*s + 1.293942)/((s + 1.878)**2 + 14.945956) + (0.988*s + 2.391948)/((s + 2.421)**2 + 13.315201)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.19478,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 86.74
+  },
+  {
+    "id": "MEM-014-1d749942",
+    "signature_hash": "1d749942",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.793,
+          "alpha": 2.917,
+          "omega": 2.738
+        },
+        {
+          "kind": "prony",
+          "c": 0.974,
+          "alpha": 0.87,
+          "omega": 2.687
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.793*s + 2.313181)/((s + 2.917)**2 + 7.496644) + (0.974*s + 0.84738)/((s + 0.87)**2 + 7.219969)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.25075,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 85.99
+  },
+  {
+    "id": "MEM-027-8f8525a1",
+    "signature_hash": "8f8525a1",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.124,
+          "beta": 0.756,
+          "mu": 0.505
+        }
+      ]
+    },
+    "laplace_kernel_str": "0.150971736/(s + 0.505)**0.756",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.25305,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 85.96
+  },
+  {
+    "id": "MEM-006-175e5fb1",
+    "signature_hash": "175e5fb1",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.25,
+          "beta": 0.698,
+          "mu": 1.31
+        }
+      ]
+    },
+    "laplace_kernel_str": "0.3253085/(s + 1.31)**0.698",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.26943,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 85.76
+  },
+  {
+    "id": "MEM-033-8b56eb86",
+    "signature_hash": "8b56eb86",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.817,
+          "alpha": 2.914,
+          "omega": 0.235
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.817*s + 2.380738)/((s + 2.914)**2 + 0.055225)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.27856,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 85.64
+  },
+  {
+    "id": "MEM-041-00a47cd3",
+    "signature_hash": "00a47cd3",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.506,
+          "beta": 0.252,
+          "mu": 1.931
+        },
+        {
+          "kind": "prony",
+          "c": 0.777,
+          "alpha": 0.48,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.777*s + 0.37296)/(s + 0.48)**2 + 1.819175248/(s + 1.931)**0.252",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0162,
+      "k_tilde_0": 3.15994,
+      "nyquist_winding": -0.00212,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 84.81
+  },
+  {
+    "id": "MEM-036-19a820c8",
+    "signature_hash": "19a820c8",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": -0.6,
+          "alpha": 1.8,
+          "omega": 1.103
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.6*s - 1.08)/((s + 1.8)**2 + 1.216609)",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.75755,
+      "k_tilde_0": -0.24234,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 84.77
+  },
+  {
+    "id": "MEM-043-2c8ae449",
+    "signature_hash": "2c8ae449",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.624,
+          "alpha": 1.698,
+          "omega": 0.0
+        },
+        {
+          "kind": "prony",
+          "c": 0.137,
+          "alpha": 1.779,
+          "omega": 1.652
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.137*s + 0.243723)/((s + 1.779)**2 + 2.729104) + (0.624*s + 1.059552)/(s + 1.698)**2",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.40884,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 84.2
+  },
+  {
+    "id": "MEM-002-eb8a04b8",
+    "signature_hash": "eb8a04b8",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": 0.3,
+          "alpha": 2.724,
+          "omega": 1.816
+        },
+        {
+          "kind": "prony",
+          "c": 1.094,
+          "alpha": 2.753,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "(0.3*s + 0.8172)/((s + 2.724)**2 + 3.297856) + (1.094*s + 3.011782)/(s + 2.753)**2",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 0.47363,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 83.57
+  },
+  {
+    "id": "MEM-032-c74c5b05",
+    "signature_hash": "c74c5b05",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": -0.471,
+          "alpha": 2.9,
+          "omega": 3.977
+        },
+        {
+          "kind": "prony",
+          "c": 0.363,
+          "alpha": 0.481,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.471*s - 1.3659)/((s + 2.9)**2 + 15.816529) + (0.363*s + 0.174603)/(s + 0.481)**2",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.9215,
+      "k_tilde_0": 0.6983,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 81.78
+  },
+  {
+    "id": "MEM-018-39a0b449",
+    "signature_hash": "39a0b449",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.463,
+          "beta": 0.847,
+          "mu": 1.732
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.516407976/(s + 1.732)**0.847",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.6757,
+      "k_tilde_0": -0.3243,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 81.22
+  },
+  {
+    "id": "MEM-045-b9b04374",
+    "signature_hash": "b9b04374",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.352,
+          "beta": 0.629,
+          "mu": 1.941
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.502038592/(s + 1.941)**0.629",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.6692,
+      "k_tilde_0": -0.3308,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 80.94
+  },
+  {
+    "id": "MEM-038-ea83266b",
+    "signature_hash": "ea83266b",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.339,
+          "beta": 0.793,
+          "mu": 1.249
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.397371393/(s + 1.249)**0.793",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.66686,
+      "k_tilde_0": -0.33314,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 80.84
+  },
+  {
+    "id": "MAG-011-5183c7b5",
+    "signature_hash": "5183c7b5",
+    "frontier": "metric_affine_hybrid",
+    "coeffs": {
+      "R": 1.0,
+      "S_dot_Q": -0.669,
+      "S_dot_Qt": -1.332,
+      "Q_sq": -1.337,
+      "Kin_Q": 1.091
+    },
+    "lagrangian_str": "(1.0)*R + (-0.669)*S_dot_Q + (-1.332)*S_dot_Qt + (-1.337)*Q_sq + (1.091)*Kin_Q",
+    "inspire_keywords": [
+      "metric-affine gravity",
+      "torsion non-metricity coupling",
+      "parity violating"
+    ],
+    "inspire_check": {
+      "query": "\"metric-affine gravity\" and \"torsion non-metricity coupling\" and \"parity violating\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_kinetic_eigval": 0.0,
+      "num_cross_terms": 2.0,
+      "num_propagating_modes": 1,
+      "proca_m_hat_sq": [
+        2.21552
+      ],
+      "gr_decoupling_limit_verified": true,
+      "curved_spacetime_adm_ghost_free": true
+    },
+    "survival_score": 80.0
+  },
+  {
+    "id": "MEM-007-5031bc17",
+    "signature_hash": "5031bc17",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "fractional_prony",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.31,
+          "beta": 0.418,
+          "mu": 1.254
+        },
+        {
+          "kind": "prony",
+          "c": -0.173,
+          "alpha": 0.862,
+          "omega": 1.651
+        },
+        {
+          "kind": "prony",
+          "c": 0.071,
+          "alpha": 1.233,
+          "omega": 2.307
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.173*s - 0.149126)/((s + 0.862)**2 + 2.725801) + (0.071*s + 0.087543)/((s + 1.233)**2 + 5.322249) - 0.65740057/(s + 1.254)**0.418",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.37175,
+      "k_tilde_0": -0.62825,
+      "nyquist_winding": 6e-05,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 78.9
+  },
+  {
+    "id": "DSC-047-0fdc20a7",
+    "signature_hash": "0fdc20a7",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -1.405,
+      "triangle_birth_threshold": 4.728,
+      "high_degree_prune_prob": 0.246,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 3,
+      "geodesic_contraction": 3,
+      "spectral_dim": 3.4981,
+      "uv_spectral_dim": 1.7619,
+      "avg_clustering": 0.2862,
+      "assortativity": -0.1396,
+      "mean_forman_curvature": -8.8763,
+      "curvature_hist": [
+        0.0314,
+        0.0908,
+        0.031,
+        0.0043,
+        0.0,
+        0.0
+      ],
+      "edge_count": 291
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.92548
+    },
+    "survival_score": 77.59
+  },
+  {
+    "id": "MEM-035-0a1f5685",
+    "signature_hash": "0a1f5685",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 1.474,
+          "beta": 0.816,
+          "mu": 0.908
+        }
+      ]
+    },
+    "laplace_kernel_str": "1.690274124/(s + 0.908)**0.816",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 1.82877,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 77.07
+  },
+  {
+    "id": "DSC-041-f2fee8e1",
+    "signature_hash": "f2fee8e1",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -0.747,
+      "triangle_birth_threshold": 0.3,
+      "high_degree_prune_prob": 0.649,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 3,
+      "geodesic_contraction": 3,
+      "spectral_dim": 3.4517,
+      "uv_spectral_dim": 1.751,
+      "avg_clustering": 0.2745,
+      "assortativity": -0.0305,
+      "mean_forman_curvature": -8.7722,
+      "curvature_hist": [
+        0.0329,
+        0.0899,
+        0.0321,
+        0.0009,
+        0.0,
+        0.0
+      ],
+      "edge_count": 281
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.92784
+    },
+    "survival_score": 76.86
+  },
+  {
+    "id": "DSC-002-83a24185",
+    "signature_hash": "83a24185",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -0.203,
+      "triangle_birth_threshold": 1.334,
+      "high_degree_prune_prob": 0.576,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 3,
+      "geodesic_contraction": 3,
+      "spectral_dim": 3.446,
+      "uv_spectral_dim": 1.7505,
+      "avg_clustering": 0.292,
+      "assortativity": -0.0208,
+      "mean_forman_curvature": -8.6619,
+      "curvature_hist": [
+        0.0363,
+        0.0759,
+        0.032,
+        0.0133,
+        0.0,
+        0.0
+      ],
+      "edge_count": 281
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.92396
+    },
+    "survival_score": 76.83
+  },
+  {
+    "id": "DSC-043-ce363c2c",
+    "signature_hash": "ce363c2c",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -0.744,
+      "triangle_birth_threshold": 2.02,
+      "high_degree_prune_prob": 0.02,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 3,
+      "geodesic_contraction": 3,
+      "spectral_dim": 3.4311,
+      "uv_spectral_dim": 1.755,
+      "avg_clustering": 0.3,
+      "assortativity": 0.0338,
+      "mean_forman_curvature": -8.055,
+      "curvature_hist": [
+        0.0285,
+        0.0893,
+        0.0318,
+        0.0129,
+        0.0,
+        0.0
+      ],
+      "edge_count": 291
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.92837
+    },
+    "survival_score": 76.54
+  },
+  {
+    "id": "DSC-030-cea8eec3",
+    "signature_hash": "cea8eec3",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -0.254,
+      "triangle_birth_threshold": 0.818,
+      "high_degree_prune_prob": 0.364,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 3,
+      "geodesic_contraction": 3,
+      "spectral_dim": 3.3455,
+      "uv_spectral_dim": 1.7399,
+      "avg_clustering": 0.314,
+      "assortativity": 0.0858,
+      "mean_forman_curvature": -7.6364,
+      "curvature_hist": [
+        0.0258,
+        0.0867,
+        0.0336,
+        0.02,
+        0.0012,
+        0.0
+      ],
+      "edge_count": 275
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.92966
+    },
+    "survival_score": 75.24
+  },
+  {
+    "id": "MEM-004-9f8b564f",
+    "signature_hash": "9f8b564f",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 0.882,
+          "beta": 0.214,
+          "mu": 0.625
+        }
+      ]
+    },
+    "laplace_kernel_str": "3.769411338/(s + 0.625)**0.214",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.06934,
+      "k_tilde_0": 4.16826,
+      "nyquist_winding": -0.00718,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 73.87
+  },
+  {
+    "id": "MEM-047-2236838b",
+    "signature_hash": "2236838b",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "multi_prony",
+      "terms": [
+        {
+          "kind": "prony",
+          "c": -0.553,
+          "alpha": 0.57,
+          "omega": 2.145
+        },
+        {
+          "kind": "prony",
+          "c": 0.716,
+          "alpha": 0.549,
+          "omega": 0.0
+        }
+      ]
+    },
+    "laplace_kernel_str": "(-0.553*s - 0.31521)/((s + 0.57)**2 + 4.601025) + (0.716*s + 0.393084)/(s + 0.549)**2",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "retarded kernel"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"retarded kernel\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.61535,
+      "k_tilde_0": 1.2402,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 73.16
+  },
+  {
+    "id": "MEM-021-cd4b27fa",
+    "signature_hash": "cd4b27fa",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 1.445,
+          "beta": 0.783,
+          "mu": 0.21
+        }
+      ]
+    },
+    "laplace_kernel_str": "1.71071238/(s + 0.21)**0.783",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 5.80603,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 72.94
+  },
+  {
+    "id": "MEM-037-38a79fea",
+    "signature_hash": "38a79fea",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": 1.374,
+          "beta": 0.854,
+          "mu": 0.122
+        }
+      ]
+    },
+    "laplace_kernel_str": "1.523357922/(s + 0.122)**0.854",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 1.0,
+      "k_tilde_0": 9.1844,
+      "nyquist_winding": -0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 71.96
+  },
+  {
+    "id": "MEM-025-695c5528",
+    "signature_hash": "695c5528",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.289,
+          "beta": 0.503,
+          "mu": 0.83
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.509241987/(s + 0.83)**0.503",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.44072,
+      "k_tilde_0": -0.55928,
+      "nyquist_winding": 1e-05,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 71.6
+  },
+  {
+    "id": "DSC-048-3fc91008",
+    "signature_hash": "3fc91008",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -0.726,
+      "triangle_birth_threshold": 2.504,
+      "high_degree_prune_prob": 0.15,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 4,
+      "geodesic_contraction": 2,
+      "spectral_dim": 3.4551,
+      "uv_spectral_dim": 1.756,
+      "avg_clustering": 0.2991,
+      "assortativity": -0.1043,
+      "mean_forman_curvature": -8.5192,
+      "curvature_hist": [
+        0.0341,
+        0.0813,
+        0.0331,
+        0.0096,
+        0.0,
+        0.0
+      ],
+      "edge_count": 287
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.93322
+    },
+    "survival_score": 68.83
+  },
+  {
+    "id": "DSC-039-dd47e31b",
+    "signature_hash": "dd47e31b",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": -1.358,
+      "triangle_birth_threshold": 1.283,
+      "high_degree_prune_prob": 0.7,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 4,
+      "geodesic_contraction": 2,
+      "spectral_dim": 3.3844,
+      "uv_spectral_dim": 1.7481,
+      "avg_clustering": 0.3239,
+      "assortativity": -0.058,
+      "mean_forman_curvature": -7.6036,
+      "curvature_hist": [
+        0.0233,
+        0.095,
+        0.0341,
+        0.0134,
+        0.0012,
+        0.0
+      ],
+      "edge_count": 280
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.9338
+    },
+    "survival_score": 67.76
+  },
+  {
+    "id": "MEM-048-6c6fd1b3",
+    "signature_hash": "6c6fd1b3",
+    "frontier": "memory_gravity",
+    "params": {
+      "kernel_type": "pure_fractional",
+      "terms": [
+        {
+          "kind": "fractional",
+          "c": -0.595,
+          "beta": 0.64,
+          "mu": 1.383
+        }
+      ]
+    },
+    "laplace_kernel_str": "-0.83545616/(s + 1.383)**0.64",
+    "inspire_keywords": [
+      "nonlocal gravity",
+      "causal memory kernel",
+      "fractional derivative"
+    ],
+    "inspire_check": {
+      "query": "\"nonlocal gravity\" and \"causal memory kernel\" and \"fractional derivative\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "min_abs_denom": 0.32111,
+      "k_tilde_0": -0.67889,
+      "nyquist_winding": 0.0,
+      "uv_gr_limit_verified": true
+    },
+    "survival_score": 66.95
+  },
+  {
+    "id": "DSC-023-23e82e4b",
+    "signature_hash": "23e82e4b",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": 0.132,
+      "triangle_birth_threshold": 0.881,
+      "high_degree_prune_prob": 0.606,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 4,
+      "geodesic_contraction": 2,
+      "spectral_dim": 2.8333,
+      "uv_spectral_dim": 1.6492,
+      "avg_clustering": 0.3379,
+      "assortativity": 0.2237,
+      "mean_forman_curvature": -3.6275,
+      "curvature_hist": [
+        0.0039,
+        0.0703,
+        0.0686,
+        0.0515,
+        0.0098,
+        0.0
+      ],
+      "edge_count": 204
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.88662
+    },
+    "survival_score": 60.2
+  },
+  {
+    "id": "DSC-024-948b751f",
+    "signature_hash": "948b751f",
+    "frontier": "discrete_spacetime",
+    "genome": {
+      "curvature_rewire_bias": 0.025,
+      "triangle_birth_threshold": 1.836,
+      "high_degree_prune_prob": 0.612,
+      "steps": 22,
+      "estimator_v": 2
+    },
+    "metrics": {
+      "connected": true,
+      "initial_defect_dist": 6,
+      "final_defect_dist": 4,
+      "geodesic_contraction": 2,
+      "spectral_dim": 2.6503,
+      "uv_spectral_dim": 1.5932,
+      "avg_clustering": 0.2779,
+      "assortativity": 0.2906,
+      "mean_forman_curvature": -2.7314,
+      "curvature_hist": [
+        0.004,
+        0.0457,
+        0.1029,
+        0.0514,
+        0.0114,
+        0.0
+      ],
+      "edge_count": 175
+    },
+    "inspire_keywords": [
+      "emergent gravity",
+      "discrete Ricci curvature",
+      "spectral dimension"
+    ],
+    "inspire_check": {
+      "query": "\"emergent gravity\" and \"discrete Ricci curvature\" and \"spectral dimension\"",
+      "total_hits": 0,
+      "top_matches": []
+    },
+    "audit_metrics": {
+      "max_baseline_cos_sim": 0.82092
+    },
+    "survival_score": 58.44
+  }
+]

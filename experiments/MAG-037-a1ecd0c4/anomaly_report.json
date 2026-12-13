@@ -1,0 +1,64 @@
+{
+  "id": "MAG-037-a1ecd0c4",
+  "frontier": "metric_affine_hybrid",
+  "sympy_4d_ricci_check": "L_R_vec = -11*Q**2/72 + 2*Q*Qt/9 + 2*Q*T/3 + Qt**2/18 - 2*Qt*T/3 + S**2/24 - 2*T**2/3 | proj_shift_residual = 0",
+  "sympy_schur_M_eff": [
+    [
+      "-12844507/750000",
+      "14694707/500000"
+    ],
+    [
+      "14694707/500000",
+      "-55915521/1000000"
+    ]
+  ],
+  "kinetic_matrix_TQ": [
+    [
+      0.59,
+      0.0
+    ],
+    [
+      0.0,
+      2.523
+    ]
+  ],
+  "nonminimal_R_T_dot_Q_coeff": 0.0,
+  "proca_eigenmodes": [
+    {
+      "mode_index": 0,
+      "m_hat_sq": -49.926351,
+      "m_hat": 7.065858,
+      "tachyonic": true,
+      "yukawa_alpha": 0.0001,
+      "eigenvector_TQ": [
+        -0.9834,
+        0.4126
+      ]
+    },
+    {
+      "mode_index": 1,
+      "m_hat_sq": -1.263099,
+      "m_hat": 1.123877,
+      "tachyonic": true,
+      "yukawa_alpha": 0.25278,
+      "eigenvector_TQ": [
+        -0.8532,
+        -0.4755
+      ]
+    }
+  ],
+  "has_tachyonic_mode": true,
+  "observational_bounds": {
+    "dominant_alpha": 0.0,
+    "dominant_m_hat": 0.0,
+    "eot_wash_lambda_max_um": 0.0,
+    "eot_wash_m_star_min_meV": 0.0,
+    "planck_anchored_lambda_m": 0.0,
+    "cassini_ppn_gamma_minus_1_at_planck": 0.0,
+    "passes_cassini_limit_2p3e_5": true
+  },
+  "plot_file": "yukawa_bounds.png",
+  "overall_rank": 1,
+  "in_top_n": true,
+  "survival_score": 94.5
+}

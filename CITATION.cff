@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this monograph, dataset, or symbolic-numerical falsification pipeline, please cite it as below."
+title: "Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers: Horizon-Decohered Causal Memory, Curved-Spacetime Ghost-Free Parity-Violating Metric-Affine Proca Hybrids, and Emergent 4D Discrete Forman-Ricci Geometry"
+type: software
+authors:
+  - name: "ofraMesseJ"
+    email: "research@oframessej.com"
+    website: "https://oframessej.com"
+url: "https://oframessej.com/monographs/gravity-discovery-lab.html"
+repository-code: "https://github.com/ofraMesseJ/Gravity-Discovery-Lab"
+date-released: "2026-12-13"
+license: MIT
+keywords:
+  - modified gravity
+  - nonlocal memory gravity
+  - metric-affine gravity
+  - discrete spacetime
+  - Forman-Ricci curvature
+  - SPARC rotation curves
+  - GWOSC
+  - neuro-symbolic physics

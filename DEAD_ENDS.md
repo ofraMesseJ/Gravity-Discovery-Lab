@@ -1,0 +1,424 @@
+# Dead Ends Log (Equivalence Killer)
+
+## Run — 2026-12-13 08:11 UTC
+- **`MEM-000-11d5af69`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-001-caf0f888`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -3.5627 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-003-669bad1a`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-007-8e0019e5`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-008-e3f3eaf2`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-009-be556603`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-010-c31c6c6a`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-013-b88ed08f`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-017-6a78863d`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MAG-000-c4c21e19`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.082) in vector sector.
+- **`MAG-003-848ede42`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.304) in vector sector.
+- **`MAG-005-6920b5e7`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.737) in vector sector.
+- **`MAG-007-a3904a3a`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | PURE_PROJECTIVE_GAUGE_EQUIVALENT: Vector sector is identically projective-invariant without new propagating modes. | NOT_A_HYBRID: Reduces to pure Torsion (Teleparallel/Einstein-Cartan) or pure Non-Metricity (Symmetric Teleparallel/Weyl).
+- **`MAG-008-3ea01576`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.123) in vector sector.
+- **`MAG-009-d5d79e99`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.225) in vector sector.
+- **`MAG-011-d5eb3ce7`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.085) in vector sector.
+- **`MAG-012-8a1f1950`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-013-dbb1862e`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.493) in vector sector.
+- **`MAG-014-768d9761`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.336) in vector sector.
+- **`MAG-015-b9cab59f`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.041) in vector sector.
+- **`MAG-016-cccd4c84`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-018-de3ad337`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.212) in vector sector.
+- **`MAG-019-e826376a`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.390) in vector sector.
+- **`DSC-000-57c6c5ed`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.2977 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.958).
+- **`DSC-001-069212a0`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3626 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.968).
+- **`DSC-002-9f327221`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7729 outside [2.0, 5.5].
+- **`DSC-003-13dcfe83`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7731 outside [2.0, 5.5].
+- **`DSC-004-66e70b9f`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7836 outside [2.0, 5.5].
+- **`DSC-005-40db010c`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8233 outside [2.0, 5.5].
+- **`DSC-006-4702e71f`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7559 outside [2.0, 5.5].
+- **`DSC-007-10896c2e`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4072 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.991).
+- **`DSC-008-a38b7f44`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.743 outside [2.0, 5.5].
+- **`DSC-009-f04254f3`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4301 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.971).
+- **`DSC-010-79f0dc05`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.9005 outside [2.0, 5.5].
+- **`DSC-011-0b4f7c03`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8126 outside [2.0, 5.5].
+- **`DSC-012-ba94e88b`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.2834 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.960).
+- **`DSC-013-e46063a8`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4503 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.981).
+- **`DSC-014-7ff3e6a9`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7825 outside [2.0, 5.5].
+- **`DSC-015-7f69d4aa`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3957 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.982).
+- **`DSC-016-425ec3bc`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8327 outside [2.0, 5.5].
+- **`DSC-017-28962d57`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3971 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.956).
+- **`DSC-018-f0c50376`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7896 outside [2.0, 5.5].
+- **`DSC-019-4b4f0622`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3512 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.959).
+
+## Run — 2026-12-13 08:11 UTC
+- **`MEM-001-a3f0777d`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-003-d2bdead1`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-005-263bbf06`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-006-fa673881`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.1339 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-008-989e82b6`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.0449 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-011-8af2a201`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-014-2b18351c`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.5304 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-015-55b1f951`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.2020 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-018-61949bca`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.2951 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-021-bbf9d8a8`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-025-cf8a7178`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-026-9105752d`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-028-fa7270ac`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-030-038fc3d0`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-031-86e3f508`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-032-ceee2b88`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-033-71d105a2`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-034-0530f308`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -1.1794 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-036-7ad6e1eb`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-037-796cfc37`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-038-58d33d1f`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-039-ba044332`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-041-5c655653`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-045-f88db19d`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-046-51d22aec`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.4773 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-048-a8c5ee44`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MAG-000-90070c82`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.329) in vector sector.
+- **`MAG-001-26a85a3a`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.337) in vector sector.
+- **`MAG-002-7785792e`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-005-96b18eae`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.341) in vector sector.
+- **`MAG-010-e5d5e664`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-012-4c090dec`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.157) in vector sector.
+- **`MAG-015-45b311fb`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.500) in vector sector.
+- **`MAG-017-3f6a8488`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.124) in vector sector.
+- **`MAG-018-8f00eccd`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.305) in vector sector.
+- **`MAG-019-a490ee6f`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.017) in vector sector.
+- **`MAG-020-13c403e3`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.833) in vector sector.
+- **`MAG-022-db277fed`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.029) in vector sector.
+- **`MAG-025-c061e2c9`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.288) in vector sector.
+- **`MAG-026-c548ceed`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.708) in vector sector.
+- **`MAG-027-e87402d9`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.746) in vector sector.
+- **`MAG-029-2c5e9bcf`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-030-0065626b`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.465) in vector sector.
+- **`MAG-032-e06c3a3e`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.160) in vector sector.
+- **`MAG-033-69e3cd00`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.351) in vector sector.
+- **`MAG-034-e968ce00`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.596) in vector sector.
+- **`MAG-035-d9659caa`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.519) in vector sector.
+- **`MAG-036-8ac4fe44`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.054) in vector sector.
+- **`MAG-039-daf08666`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.486) in vector sector.
+- **`MAG-041-aecd442a`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-043-a14acedc`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.499) in vector sector.
+- **`MAG-044-d71c6cdd`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR.
+- **`MAG-045-2d1b6e32`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.195) in vector sector.
+- **`DSC-000-02788f3a`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8078 outside [2.0, 5.5].
+- **`DSC-001-b6c740e8`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4135 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.962).
+- **`DSC-002-2c3117ae`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8225 outside [2.0, 5.5].
+- **`DSC-003-3bec1773`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3611 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.974).
+- **`DSC-004-2a2baca9`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8296 outside [2.0, 5.5].
+- **`DSC-005-2ba929d6`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3066 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.957).
+- **`DSC-006-f200bf78`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3111 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-007-c172a709`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.5476 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.989).
+- **`DSC-008-5638b0bc`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8383 outside [2.0, 5.5].
+- **`DSC-009-97edfe75`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.5002 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.985).
+- **`DSC-010-5c2e3840`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.2444 outside [2.0, 5.5].
+- **`DSC-011-899b4ee2`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4204 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.988).
+- **`DSC-012-fac902e1`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.779 outside [2.0, 5.5].
+- **`DSC-013-0b6c1c08`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7849 outside [2.0, 5.5].
+- **`DSC-014-73f7f941`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3465 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-015-7be26304`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7557 outside [2.0, 5.5].
+- **`DSC-016-f52521e5`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7838 outside [2.0, 5.5].
+- **`DSC-017-ac65736d`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4909 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.984).
+- **`DSC-018-d2dbb834`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3875 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.979).
+- **`DSC-019-b4f2175a`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8348 outside [2.0, 5.5].
+- **`DSC-020-56858cb7`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7247 outside [2.0, 5.5].
+- **`DSC-021-e45137db`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.324 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.957).
+- **`DSC-022-76a8d0aa`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8299 outside [2.0, 5.5].
+- **`DSC-023-2ec80390`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3391 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.968).
+- **`DSC-024-28730b5e`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3206 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.955).
+- **`DSC-025-cae7079a`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8266 outside [2.0, 5.5].
+- **`DSC-026-5616b6ac`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.836 outside [2.0, 5.5].
+- **`DSC-027-e2554299`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8063 outside [2.0, 5.5].
+- **`DSC-028-9d900d1c`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8084 outside [2.0, 5.5].
+- **`DSC-029-acc6417e`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7367 outside [2.0, 5.5].
+- **`DSC-030-9dcf25f3`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8184 outside [2.0, 5.5].
+- **`DSC-031-72677004`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8296 outside [2.0, 5.5].
+- **`DSC-032-4f9ce34a`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4106 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.974).
+- **`DSC-033-9190cac1`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7711 outside [2.0, 5.5].
+- **`DSC-034-8914fe97`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4229 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.968).
+- **`DSC-035-06afb096`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.786 outside [2.0, 5.5].
+- **`DSC-036-a3f44f1a`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.797 outside [2.0, 5.5].
+- **`DSC-037-183b9711`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8208 outside [2.0, 5.5].
+- **`DSC-038-56ec066b`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4492 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.969).
+- **`DSC-039-147160d0`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7998 outside [2.0, 5.5].
+- **`DSC-040-9afe231c`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7819 outside [2.0, 5.5].
+- **`DSC-041-30c3d3d7`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7814 outside [2.0, 5.5].
+- **`DSC-042-1345c245`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.4581 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.993).
+- **`DSC-043-b300640f`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3328 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.973).
+- **`DSC-044-2d8a0f24`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.795 outside [2.0, 5.5].
+- **`DSC-045-faab8b35`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.3781 outside [2.0, 5.5]. | NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-046-c89cb3d7`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8255 outside [2.0, 5.5].
+- **`DSC-047-76587fb7`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7759 outside [2.0, 5.5].
+- **`DSC-048-311562c7`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0). | UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.7921 outside [2.0, 5.5].
+- **`DSC-049-551c3806`** (discrete_spacetime): UNPHYSICAL_SPECTRAL_DIMENSION: d_s = 1.8136 outside [2.0, 5.5].
+
+## Run — 2026-12-13 08:51 UTC
+- **`MAG-003-93752dcb`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-007-951ae539`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -8.4126) around Minkowski vacuum.
+- **`MAG-024-8bb0cf34`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -1.2135) around Minkowski vacuum.
+- **`MAG-046-0cffc7e6`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-048-94fdc7cc`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+
+## Run — 2026-12-13 08:52 UTC
+- **`MEM-008-7cb98be4`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-015-0139abd9`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.1306 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -1.3061e-01 on real RHP s > 0.
+- **`MEM-016-81e17e0b`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-017-714e8649`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-019-0c3e2ea0`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-020-e841ca90`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-022-cae6a6fb`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-023-c42ae642`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-028-3848b8d5`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.3371 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -3.3713e-01 on real RHP s > 0.
+- **`MEM-029-fcacb0f6`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-030-945a0c00`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-034-9da5379a`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-039-2e703eb8`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-049-40e4029e`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MAG-000-a61a5eec`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-002-b2438486`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.998) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(0.4898, -0.401), (0.4898, 0.401)] violates unitary Minkowski propagation.
+- **`MAG-003-c667fed9`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -2.0480) around Minkowski vacuum.
+- **`MAG-004-5c42c226`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.646) in vector sector.
+- **`MAG-006-9c84ebe2`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.802) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(3.1614, -8.0426), (3.1614, 8.0426)] violates unitary Minkowski propagation.
+- **`MAG-007-dda9a877`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.180) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.6375) around Minkowski vacuum.
+- **`MAG-008-3e56fc34`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.423) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -17.0966) around Minkowski vacuum.
+- **`MAG-010-a0b21710`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-012-c41e5bbf`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.695) in vector sector.
+- **`MAG-013-27b17213`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -6.1715) around Minkowski vacuum.
+- **`MAG-015-98f2d712`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.299) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -7.8783) around Minkowski vacuum.
+- **`MAG-016-657d6313`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.206) in vector sector.
+- **`MAG-017-28c9859e`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -6.2290) around Minkowski vacuum.
+- **`MAG-018-b0ebba38`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.251) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(2.1854, -7.6423), (2.1854, 7.6423)] violates unitary Minkowski propagation.
+- **`MAG-019-96c6707f`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.600) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.8715) around Minkowski vacuum.
+- **`MAG-020-e3f0e852`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.810) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(-2.0368, -8.4128), (-2.0368, 8.4128)] violates unitary Minkowski propagation.
+- **`MAG-021-9a0d03fd`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -4.3411) around Minkowski vacuum.
+- **`MAG-023-d3342768`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.499) in vector sector.
+- **`MAG-024-244f6c6c`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-025-16881428`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-026-552f3a6d`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.609) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -3.3760) around Minkowski vacuum.
+- **`MAG-028-b284067d`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.261) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -52.5895) around Minkowski vacuum.
+- **`MAG-029-c9741b01`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-031-46ec2387`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.134) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(-1.227, -3.183), (-1.227, 3.183)] violates unitary Minkowski propagation.
+- **`MAG-033-62350469`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-034-b16a9731`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.864) in vector sector.
+- **`MAG-035-191fb2d2`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.852) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -17.2942) around Minkowski vacuum.
+- **`MAG-036-6ab9c5a9`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -8.6763) around Minkowski vacuum.
+- **`MAG-037-50905485`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.210) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.0954) around Minkowski vacuum.
+- **`MAG-038-7f407c7d`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-041-82500130`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.014) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(-4.9708, -3.7161), (-4.9708, 3.7161)] violates unitary Minkowski propagation.
+- **`MAG-042-840c4676`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.470) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -3.9288) around Minkowski vacuum.
+- **`MAG-044-eeebd386`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.470) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -1.5358) around Minkowski vacuum.
+- **`MAG-045-a586db8b`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -11.6736) around Minkowski vacuum.
+- **`MAG-046-7b818a20`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.098) in vector sector.
+- **`MAG-049-1f805e20`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.514) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(0.2978, -0.8334), (0.2978, 0.8334)] violates unitary Minkowski propagation.
+- **`DSC-000-eadf8df7`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.969).
+- **`DSC-001-b95326fe`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.947).
+- **`DSC-003-65ac345d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.948).
+- **`DSC-004-20634f2b`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.944).
+- **`DSC-005-bbcf48fb`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.955).
+- **`DSC-006-ed3f5bed`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.967).
+- **`DSC-007-af8ec432`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-008-b1aaddf4`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.974).
+- **`DSC-009-679c7475`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.969).
+- **`DSC-010-51f5f9d0`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.973).
+- **`DSC-011-e4e9a1d9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.958).
+- **`DSC-012-26d16b74`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.981).
+- **`DSC-013-d51c7da4`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.942).
+- **`DSC-014-b5d65d43`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.990).
+- **`DSC-015-fda4479c`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-016-c56ccb86`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.968).
+- **`DSC-017-32a4c229`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.968).
+- **`DSC-018-09f2b1d9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.992).
+- **`DSC-019-a2e49bd3`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-020-bc8e1f8e`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-021-97ffc920`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-022-37917ba9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.988).
+- **`DSC-025-597a9b1f`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.993).
+- **`DSC-026-97cf8e75`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.980).
+- **`DSC-027-79a1fc62`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.966).
+- **`DSC-028-20f55467`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.952).
+- **`DSC-029-30042418`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.973).
+- **`DSC-031-6c2719b9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-032-e7cf6e6a`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.971).
+- **`DSC-033-522550b2`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-034-883b0703`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.991).
+- **`DSC-035-b5a4ff67`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.962).
+- **`DSC-036-c86d0374`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.954).
+- **`DSC-037-2da0cec9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.943).
+- **`DSC-038-a8fd6747`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-040-a6b5b48e`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.962).
+- **`DSC-042-009e8150`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.960).
+- **`DSC-044-33323e51`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.966).
+- **`DSC-045-43d30ba7`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.956).
+- **`DSC-046-cdc7cff0`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.954).
+- **`DSC-049-d4f82e03`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.950).
+
+## Run — 2026-12-13 10:16 UTC
+- **`MAG-005-d705fe09`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-009-1ad50260`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-030-0b598e9e`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-039-6e87eda3`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-040-4da24aef`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+
+## Run — 2026-12-13 10:16 UTC
+- **`MEM-000-d93faaaf`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-005-2310d39c`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -1.1040 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -1.1040e+00 on real RHP s > 0.
+- **`MEM-006-fb7decc2`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-009-abe0f54b`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-011-1de7b0ca`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-012-be4845b5`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-013-de8bfca7`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-015-e84b5d71`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-016-5e008a5e`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-017-bb109f3f`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-018-8c63320a`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-025-115b6cf6`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-027-332f8512`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-028-e5704813`** (memory_gravity): CAUSAL_RHP_INSTABILITY: Nyquist winding (-2.00) indicates unstable pole(s) in Re(s) > 0.
+- **`MEM-030-582f86bd`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-031-bdaad6a6`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.2427 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -2.4271e-01 on real RHP s > 0.
+- **`MEM-034-a14aef97`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -1.1381 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-0.99) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -1.1381e+00 on real RHP s > 0.
+- **`MEM-039-01c93a08`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-040-a4bb130e`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-044-1318c219`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -1.7206 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-0.99) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -1.7206e+00 on real RHP s > 0.
+- **`MEM-050-4d35949b`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-051-80bc24aa`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-053-d5dd4e29`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-056-32f82bd9`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-057-a41c6192`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-063-9ad2712b`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-066-550db5f7`** (memory_gravity): LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-069-a1ca84d6`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff.
+- **`MEM-070-78e70a6b`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -2.5922 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -2.5922e+00 on real RHP s > 0.
+- **`MEM-071-4a7a3e75`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.5561 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -5.5610e-01 on real RHP s > 0.
+- **`MEM-073-acacf71b`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.2529 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -2.5290e-01 on real RHP s > 0.
+- **`MEM-074-db75a395`** (memory_gravity): TRIVIAL_G_RENORMALIZATION: Nonzero delta contact term merely rescales G_eff. | LOCAL_SCALAR_TENSOR_EQUIVALENT: Pure real-exponential kernel localizes to standard auxiliary scalar-tensor gravity.
+- **`MEM-076-3d470884`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -0.4279 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -4.2793e-01 on real RHP s > 0.
+- **`MEM-078-527bfd68`** (memory_gravity): IR_GHOST_OR_ANTIGRAVITY_INSTABILITY: 1 + K_tilde(0) = -1.1767 violates weak-field Solar System limit. | CAUSAL_RHP_INSTABILITY: Nyquist winding (-1.00) indicates unstable pole(s) in Re(s) > 0. | REAL_RHP_TACHYON_POLE: 1 + K_tilde(s) drops to -1.1767e+00 on real RHP s > 0.
+- **`MAG-000-fbe3362a`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.117) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.2783) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-001-793f664d`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-002-0ee02e1f`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.996) in vector sector.
+- **`MAG-003-016145b0`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.410) in vector sector.
+- **`MAG-004-5cde9b51`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.1573) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-005-af88a754`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.330) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(-1.8369, -3.8227), (-1.8369, 3.8227)] violates unitary Minkowski propagation.
+- **`MAG-006-3fc734e6`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-007-e5dc7ee0`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-011-e524cac9`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.068) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(7.2532, -4.9885), (7.2532, 4.9885)] violates unitary Minkowski propagation.
+- **`MAG-012-86491731`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.382) in vector sector.
+- **`MAG-015-c9cc4ef5`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.1659) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-017-eeafd8f7`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.007) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -59.5148) around Minkowski vacuum.
+- **`MAG-018-471b24f8`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.316) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -11.1364) around Minkowski vacuum.
+- **`MAG-021-d44bd646`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-022-ba407462`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.013) in vector sector.
+- **`MAG-023-b21d6973`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-024-247b5b3e`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-025-b22ab0c2`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.037) in vector sector.
+- **`MAG-027-d226f97b`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-028-42997109`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.277) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(5.3584, -2.4233), (5.3584, 2.4233)] violates unitary Minkowski propagation.
+- **`MAG-029-f989b18a`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-030-059c0560`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.219) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -8.3942) around Minkowski vacuum.
+- **`MAG-031-da8967e5`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.281) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(1.817, -0.7874), (1.817, 0.7874)] violates unitary Minkowski propagation. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-032-3e62c708`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.0012) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-034-e5b2a0d2`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.906) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -1.0463) around Minkowski vacuum.
+- **`MAG-035-3d987587`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.301) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -4.0376) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-036-1f1f7322`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.290) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -2.4421) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-037-aff0a270`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.368) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -116.4215) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-038-7577d0e2`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-040-0609d87c`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.154) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -4.3839) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-041-7224142f`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-042-5bae3463`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.749) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -157.6483) around Minkowski vacuum.
+- **`MAG-044-28eb4085`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.191) in vector sector.
+- **`MAG-046-ac43ec3c`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.613) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.3924) around Minkowski vacuum.
+- **`MAG-048-2493adda`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-049-5bd22324`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.780) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -360.7019) around Minkowski vacuum.
+- **`MAG-051-1b1ee271`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.582) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -18.5820) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-052-a1cc6cbf`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.265) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(13.0208, -9.5583), (13.0208, 9.5583)] violates unitary Minkowski propagation.
+- **`MAG-054-c63a5c48`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-1.072) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.4021) around Minkowski vacuum.
+- **`MAG-055-61df30ea`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.132) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -155.9463) around Minkowski vacuum.
+- **`MAG-056-5606acef`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.625) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(0.9596, -2.7813), (0.9596, 2.7813)] violates unitary Minkowski propagation. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-058-b70fc864`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -0.2680) around Minkowski vacuum.
+- **`MAG-061-3d06ab57`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.108) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -12.5368) around Minkowski vacuum.
+- **`MAG-064-a7daf8e1`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.378) in vector sector.
+- **`MAG-066-b37da97d`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-3.486) in vector sector.
+- **`MAG-067-9db706e1`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-068-b7f1c206`** (metric_affine_hybrid): CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-070-10a639e7`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.220) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -17.2038) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-072-aeab8a3e`** (metric_affine_hybrid): NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order). | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-073-cff77347`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.335) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(-0.022, -1.6634), (-0.022, 1.6634)] violates unitary Minkowski propagation. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-074-29060426`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.877) in vector sector. | TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -9.5511) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`MAG-075-81e42aac`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-2.488) in vector sector.
+- **`MAG-076-5f122044`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.396) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(1.2402, -0.5537), (1.2402, 0.5537)] violates unitary Minkowski propagation.
+- **`MAG-077-7e354f98`** (metric_affine_hybrid): ALGEBRAICALLY_ELIMINABLE: No kinetic or non-minimal terms; post-Riemannian fields integrate out to GR. | NO_LINEAR_PROPAGATING_MODES: Linearized Minkowski Proca spectrum has 0 propagating degrees of freedom (collapses to vacuum GR at linear order).
+- **`MAG-078-1c01a855`** (metric_affine_hybrid): KINETIC_GHOST_INSTABILITY: Negative kinetic eigenvalue (-0.130) in vector sector. | COMPLEX_LEE_WICK_GHOST_MASS: Complex squared Proca mass [(13.3159, -13.058), (13.3159, 13.058)] violates unitary Minkowski propagation.
+- **`MAG-079-a01bd758`** (metric_affine_hybrid): TACHYONIC_PROCA_INSTABILITY: Negative/zero squared Proca mass (min m_hat^2 = -8.8785) around Minkowski vacuum. | CURVED_BACKGROUND_BOULWARE_DESER_GHOST: Non-minimal R*(T.Q) coupling breaks primary Proca constraint Pi^0=0 on curved FLRW/Bianchi backgrounds (ADM velocity rank 1 -> 2, opposite-sign ghost eigenvalue).
+- **`DSC-000-2ec140da`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.957).
+- **`DSC-001-dc45fb84`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.967).
+- **`DSC-002-305f4478`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.962).
+- **`DSC-005-2f3a4e5f`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.971).
+- **`DSC-006-42a0831d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.967).
+- **`DSC-007-50a950d5`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.961).
+- **`DSC-008-ee6188a4`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.951).
+- **`DSC-009-6bc824dd`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.950).
+- **`DSC-010-3fa83861`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-011-2b80291f`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.946).
+- **`DSC-012-cc3dc065`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-013-06093c76`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-014-db5e7a4d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.980).
+- **`DSC-015-4de382ad`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-016-34f05ed3`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-017-c57d6783`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.985).
+- **`DSC-018-0846e7d6`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-019-5983de08`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-020-73952db7`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.974).
+- **`DSC-021-692ecd10`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.966).
+- **`DSC-022-10cd06e8`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.966).
+- **`DSC-023-b4405236`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.956).
+- **`DSC-024-6251ccdd`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.981).
+- **`DSC-025-8559bd9e`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.969).
+- **`DSC-026-4dbf987d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.984).
+- **`DSC-027-6fcaef87`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-028-548c03ab`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.985).
+- **`DSC-029-100e06ea`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.953).
+- **`DSC-030-ab893456`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-031-92a10695`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.988).
+- **`DSC-032-d6e6322c`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.979).
+- **`DSC-033-a1146833`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-034-246d79d9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.988).
+- **`DSC-035-e516d1fd`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.982).
+- **`DSC-036-c65f9f0c`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.972).
+- **`DSC-037-65bd3312`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.985).
+- **`DSC-040-8f182978`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.953).
+- **`DSC-041-83a2b277`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.960).
+- **`DSC-042-5547964d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.967).
+- **`DSC-043-19244670`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.964).
+- **`DSC-044-d147edc0`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.941).
+- **`DSC-045-a4829630`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.980).
+- **`DSC-046-4e1e0121`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.958).
+- **`DSC-047-99a12577`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-048-d8f84815`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.990).
+- **`DSC-049-f3c43430`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.982).
+- **`DSC-050-bfcd7d79`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.984).
+- **`DSC-051-8b443689`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-052-e27ac044`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.970).
+- **`DSC-053-6e874215`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.962).
+- **`DSC-054-2f7ca3d1`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.981).
+- **`DSC-056-f0bf5a84`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-057-2e19804b`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.996).
+- **`DSC-058-2793e5e7`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.992).
+- **`DSC-059-a84bc9d8`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.982).
+- **`DSC-060-5f764dd6`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.977).
+- **`DSC-061-c294a89f`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.986).
+- **`DSC-062-590c012d`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-063-5c31738e`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.991).
+- **`DSC-064-e816bcbb`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.965).
+- **`DSC-065-89692ce9`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-066-4de416ce`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.984).
+- **`DSC-067-a1a873ad`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-068-5b1411bc`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.957).
+- **`DSC-070-bea86459`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.984).
+- **`DSC-071-eb541adc`** (discrete_spacetime): NO_EMERGENT_ATTRACTION: Defect geodesic distance did not contract (delta=0).
+- **`DSC-073-8ddc0baa`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.975).
+- **`DSC-074-7e6093a2`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+- **`DSC-075-6347023b`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.959).
+- **`DSC-076-3a8b6a04`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.961).
+- **`DSC-077-011b1978`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.961).
+- **`DSC-078-30eaa472`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.966).
+- **`DSC-079-99aecffa`** (discrete_spacetime): NULL_GRAPH_EQUIVALENT: Curvature fingerprint matches barabasi_albert (cosine=0.963).
+

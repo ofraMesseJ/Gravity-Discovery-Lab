@@ -1,0 +1,37 @@
+{
+  "title": "Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers",
+  "description": "Research-grade symbolic-numerical discovery and falsification pipeline across Horizon-Decohered Prony Memory Gravity (HDPMG), Parity-Violating Dual-Proca Metric-Affine Gravity (PV-DP-MAG), and Emergent 4D Discrete Forman-Ricci Geometry, published by ofraMesseJ (oframessej.com).",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "ofraMesseJ",
+      "affiliation": "ofraMesseJ — Foundational Models for Physical Reality (FMPR) & Neuro-Symbolic Physics Division (https://oframessej.com)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "notes": "Published by ofraMesseJ (https://oframessej.com/monographs/gravity-discovery-lab.html; Monograph MON-05; contact: research@oframessej.com).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ofraMesseJ/Gravity-Discovery-Lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oframessej.com/monographs/gravity-discovery-lab.html",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "modified gravity",
+    "nonlocal gravity",
+    "metric-affine gravity",
+    "Forman-Ricci curvature",
+    "SPARC",
+    "GWOSC",
+    "ofraMesseJ"
+  ]
+}

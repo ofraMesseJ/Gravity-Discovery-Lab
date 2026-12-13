@@ -1,0 +1,70 @@
+{
+  "sparc": {
+    "n_galaxies": 175,
+    "n_radial_points": 3389,
+    "hdpmg_fitted_params": {
+      "a0_m_s2": 4.860586258475626e-10,
+      "kappa_m": 0.54292,
+      "omega_star_rad_s": 1e-15
+    },
+    "models": {
+      "newtonian_baryons": {
+        "rar_rms_dex": 0.53069,
+        "global_reduced_chi2_raw": 578.479,
+        "global_reduced_chi2_10pct_sys": 13.086,
+        "median_galaxy_chi2_10pct_sys": 12.572
+      },
+      "unscreened_linear_prony": {
+        "id": "MEM-014-33358b92",
+        "rar_rms_dex": 0.52362,
+        "global_reduced_chi2_raw": 563.559,
+        "global_reduced_chi2_10pct_sys": 12.815,
+        "median_galaxy_chi2_10pct_sys": 12.253
+      },
+      "static_rar_mond": {
+        "rar_rms_dex": 0.19886,
+        "global_reduced_chi2_raw": 50.006,
+        "global_reduced_chi2_10pct_sys": 3.211,
+        "median_galaxy_chi2_10pct_sys": 1.579
+      },
+      "covariant_hdpmg": {
+        "rar_rms_dex": 0.19425,
+        "global_reduced_chi2_raw": 50.11,
+        "global_reduced_chi2_10pct_sys": 2.857,
+        "median_galaxy_chi2_10pct_sys": 1.424
+      }
+    }
+  },
+  "solar_system": {
+    "Mercury": {
+      "r_au": 0.3871,
+      "g_newton_m_s2": 0.03957560840626428,
+      "hdpmg_delta_g_over_g": 8.189481496244713e-17,
+      "unscreened_simple_mond_delta_g_over_g": -0.9999449363665248
+    },
+    "Earth": {
+      "r_au": 1.0,
+      "g_newton_m_s2": 0.005930262843244523,
+      "hdpmg_delta_g_over_g": 3.647207930502595e-15,
+      "unscreened_simple_mond_delta_g_over_g": -0.999857759666345
+    },
+    "Saturn": {
+      "r_au": 9.537,
+      "g_newton_m_s2": 6.52004176208899e-05,
+      "hdpmg_delta_g_over_g": 3.016390954694602e-11,
+      "unscreened_simple_mond_delta_g_over_g": -0.9986442773772528
+    }
+  },
+  "gwosc": {
+    "n_events_with_distance": 297,
+    "max_luminosity_distance_mpc": 9000.0,
+    "max_aligned_dephasing_rad": 1.1908931645114227e-15,
+    "delta_vg_over_c_100hz": 6.876153739012086e-37
+  },
+  "bullet_cluster_wake": {
+    "t_post_collision_myr": 120.0,
+    "gas_peak_x_kpc": 105.0,
+    "memory_wake_peak_x_kpc": 200.0,
+    "wake_offset_kpc": 95.0
+  }
+}

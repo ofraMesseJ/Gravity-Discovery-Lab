@@ -1,0 +1,53 @@
+{
+  "id": "MAG-007-951ae539",
+  "frontier": "metric_affine_hybrid",
+  "sympy_4d_ricci_check": "L_R_vec = -11*Q**2/72 + 2*Q*Qt/9 + 2*Q*T/3 + Qt**2/18 - 2*Qt*T/3 + S**2/24 - 2*T**2/3 | proj_shift_residual = 0",
+  "sympy_schur_M_eff": [
+    [
+      "-137883607/3196110000",
+      "335283/532685"
+    ],
+    [
+      "335283/532685",
+      "-13202299/48154724"
+    ]
+  ],
+  "kinetic_matrix_TQ": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.059
+    ]
+  ],
+  "nonminimal_R_T_dot_Q_coeff": 1.494,
+  "proca_eigenmodes": [
+    {
+      "mode_index": 0,
+      "m_hat_sq": -0.25889,
+      "m_hat": 0.508812,
+      "tachyonic": true,
+      "yukawa_alpha": 0.3509,
+      "eigenvector_TQ": [
+        0.0,
+        0.9717
+      ]
+    }
+  ],
+  "has_tachyonic_mode": true,
+  "observational_bounds": {
+    "dominant_alpha": 0.0,
+    "dominant_m_hat": 0.0,
+    "eot_wash_lambda_max_um": 0.0,
+    "eot_wash_m_star_min_meV": 0.0,
+    "planck_anchored_lambda_m": 0.0,
+    "cassini_ppn_gamma_minus_1_at_planck": 0.0,
+    "passes_cassini_limit_2p3e_5": true
+  },
+  "plot_file": "yukawa_bounds.png",
+  "overall_rank": 7,
+  "in_top_n": false,
+  "survival_score": 88.0
+}
