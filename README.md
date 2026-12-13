@@ -10,7 +10,7 @@
 
 [![Read PDF](https://img.shields.io/badge/Read_Full_Paper-PDF-E8A838?style=flat-square&labelColor=08080A)](./paper/ofraMesseJ_Gravity_Discovery_Monograph_2026.pdf)
 [![Web Monograph](https://img.shields.io/badge/Web_Monograph-oframessej.com-F4F1EA?style=flat-square&labelColor=08080A)](https://oframessej.com/monographs/gravity-discovery-lab.html)
-[![Research Desk](https://img.shields.io/badge/Research_Desk-research%40oframessej.com-4EA876?style=flat-square&labelColor=08080A)](mailto:research@oframessej.com)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25154008-4EA876?style=flat-square&labelColor=08080A)](https://doi.org/10.5281/zenodo.25154008)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B87814?style=flat-square&labelColor=08080A)](./LICENSE)
 
 ## Abstract
@@ -49,7 +49,7 @@ python -m venv .venv
 
 ## Citation
 
-> ofraMesseJ FMPR & Neuro-Symbolic Physics Division (2026). *Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers: Horizon-Decohered Causal Memory, Curved-Spacetime Ghost-Free Parity-Violating Metric-Affine Proca Hybrids, and Emergent 4D Discrete Forman-Ricci Geometry.* ofraMesseJ Technical Monograph MON-05. https://oframessej.com/monographs/gravity-discovery-lab.html
+> ofraMesseJ FMPR & Neuro-Symbolic Physics Division (2026). *Automated Symbolic-Numerical Falsification Across Three Modified-Gravity Frontiers: Horizon-Decohered Causal Memory, Curved-Spacetime Ghost-Free Parity-Violating Metric-Affine Proca Hybrids, and Emergent 4D Discrete Forman-Ricci Geometry.* ofraMesseJ Technical Monograph MON-05. DOI: `10.5281/zenodo.25154008`. https://oframessej.com/monographs/gravity-discovery-lab.html
 
 ---
-<sub>Part of the [**ofraMesseJ**](https://oframessej.com) Open Technical Archive · Research &amp; Publishing Desk: [`research@oframessej.com`](mailto:research@oframessej.com) · See [SECURITY.md](./SECURITY.md) for responsible disclosure.</sub>
+<sub>Part of the [**ofraMesseJ**](https://oframessej.com) Open Technical Archive · [Research &amp; Publications Desk](https://oframessej.com/#contact) · See [SECURITY.md](./SECURITY.md) for responsible disclosure.</sub>
